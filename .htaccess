@@ -10,6 +10,11 @@
     LimitRequestBody 20971520
 </Files>
 
+# Keep the contact-form block list private (PHP reads it from disk; browsers can't)
+<Files "blocked.json">
+    Require all denied
+</Files>
+
 RewriteEngine On
 RewriteBase /
 

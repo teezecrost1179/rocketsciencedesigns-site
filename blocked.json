@@ -1,0 +1,15 @@
+{
+  "blockSets": [
+    {
+      "label": "aidan-sowa",
+      "match": "any",
+      "conditions": [
+        { "field": "message", "contains": "401-219-4207" },
+        { "field": "email", "contains": "talltower100" },
+        { "field": "message", "contains": "talltower100" },
+        { "field": "message", "contains": "Aidan Sowa" },
+        { "field": "name", "contains": "Aidan Sowa" }
+      ]
+    }
+  ]
+}

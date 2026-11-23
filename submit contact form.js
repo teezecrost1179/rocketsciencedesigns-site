@@ -12,8 +12,9 @@ const contactForm = document.getElementById('contact-form');
           body: formData,
         });
         const text = await res.text();
+        const modal = document.getElementById('form-success-modal');
         if (res.ok) {
-          const modal = document.getElementById('form-success-modal');
+          // Success – show message, reset form, auto-fade after 7s.
           document.getElementById('form-success-text').innerText = text;
           modal.classList.remove('is-fading');
           modal.hidden = false;
@@ -25,6 +26,11 @@ const contactForm = document.getElementById('contact-form');
               modal.classList.remove('is-fading');
             }, 600);
           }, 7000);
+        } else if (res.status === 403) {
+          // Blocked – show the block message in the modal and leave it up.
+          document.getElementById('form-success-text').innerText = text;
+          modal.classList.remove('is-fading');
+          modal.hidden = false;
         } else {
           responseEl.innerText = text;
         }
