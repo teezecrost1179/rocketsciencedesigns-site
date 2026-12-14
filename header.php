@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<?php $metaDescription = $metaDescription ?? $pageDescription ?? null; ?>
     <meta charset="UTF-8">
     <title><?= htmlspecialchars($pageTitle ?? 'Web Design, Shopify & Automation Winnipeg | Rocket Science Designs') ?></title>
 
@@ -85,6 +86,7 @@
       ]
     }
     </script>
+    <?= $extraHead ?? '' ?>
 </head>
 <body>
 <div class="page-bg">

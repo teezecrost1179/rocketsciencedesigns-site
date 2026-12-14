@@ -1,0 +1,215 @@
+/* Work page and case study styles. Tokens come from style.css. */
+
+main.work-page { padding-block: 0; }
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+.work-page a:focus-visible,
+.work-page button:focus-visible,
+.work-dialog a:focus-visible,
+.work-dialog button:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 3px;
+}
+
+.work-intro { padding-block: 88px 64px; }
+.work-intro .section-title { max-width: 18ch; }
+.work-lede { max-width: 60ch; margin: 20px 0 0; font-size: 22px; line-height: 1.5; color: var(--text-muted); }
+.work-sub { margin: 8px 0 32px; color: var(--text-muted); }
+
+.work-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+.work-tag {
+    padding: 4px 10px;
+    border: 1px solid #d5d7dd;
+    border-radius: 999px;
+    font: 600 13px/1.4 "Manrope", system-ui, sans-serif;
+    color: #444;
+}
+
+/* Featured case studies */
+.work-cases {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.work-case {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    overflow: hidden;
+    border-radius: 14px;
+    background: #f4f5f8;
+    text-decoration: none;
+    transition: transform .18s ease, box-shadow .18s ease;
+}
+.work-case picture { display: block; }
+.work-case__img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    object-position: top center;
+}
+.work-case__body { display: flex; flex: 1; flex-direction: column; gap: 12px; padding: 24px 28px 28px; }
+.work-case__client { margin: 0; font: 700 26px/1.2 "Manrope", system-ui, sans-serif; }
+.work-case__result { font-size: 18px; line-height: 1.5; color: #444; }
+.work-case__more { margin-top: auto; padding-top: 4px; font: 700 16px "Manrope", system-ui, sans-serif; color: var(--accent); }
+
+/* Filter bar */
+.work-filters { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 32px; }
+.work-filters button {
+    flex: none;
+    min-height: 44px;
+    padding: 8px 18px;
+    border: 1px solid #c9ccd3;
+    border-radius: 999px;
+    background: #fff;
+    color: var(--text-body);
+    font: 600 15px "Manrope", system-ui, sans-serif;
+    cursor: pointer;
+}
+.work-filters button:hover { border-color: #888; }
+.work-filters button[aria-pressed="true"] { border-color: var(--accent); background: var(--accent); color: #fff; }
+
+/* Grid */
+.work-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 24px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.work-card {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border-radius: 10px;
+    background: #f4f5f8;
+    scroll-margin-top: calc(var(--nav-height) + 16px);
+    transition: transform .18s ease, box-shadow .18s ease;
+}
+.work-card[hidden] { display: none; }
+.work-card__link { display: block; flex: 1; text-decoration: none; }
+.work-card__link:focus-visible { outline-offset: -3px !important; }
+.work-card__media { position: relative; display: block; }
+.work-card__media picture { display: block; }
+.work-card__thumb { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
+.work-card__play {
+    position: absolute;
+    right: 12px;
+    bottom: 12px;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, .72);
+}
+.work-card__play::after {
+    content: "";
+    position: absolute;
+    top: 13px;
+    left: 17px;
+    border-block: 9px solid transparent;
+    border-left: 14px solid #fff;
+}
+.work-card__body { display: block; padding: 14px 16px 16px; }
+.work-card__title { margin: 0 0 4px; font: 600 17px/1.3 "Manrope", system-ui, sans-serif; }
+.work-card__client { display: block; font: 400 14px/1.4 "Manrope", system-ui, sans-serif; color: #555; }
+.work-card__case {
+    padding: 0 16px 16px;
+    font: 600 14px "Manrope", system-ui, sans-serif;
+    color: var(--accent);
+    text-decoration: none;
+}
+.work-card__case:hover { text-decoration: underline; }
+
+.work-case:hover,
+.work-card:hover { transform: translateY(-3px); box-shadow: 0 16px 32px rgba(0, 0, 0, .14); }
+
+/* Call to action */
+.work-cta { text-align: center; }
+.work-cta p { max-width: 56ch; margin: 16px auto 28px; color: var(--text-muted); }
+
+/* Detail dialog */
+body:has(.work-dialog[open]) { overflow: hidden; }
+.work-dialog {
+    width: min(940px, calc(100vw - 24px));
+    max-height: calc(100vh - 32px);
+    max-height: calc(100dvh - 32px);
+    padding: 0;
+    border: 0;
+    border-radius: 12px;
+    background: #fff;
+    color: var(--text-body);
+    box-shadow: 0 18px 45px rgba(0, 0, 0, .45);
+    overscroll-behavior: contain;
+}
+.work-dialog::backdrop { background: rgba(0, 0, 0, .85); }
+.work-dialog__inner { padding: 0 28px 28px; }
+.work-dialog__bar {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 0;
+    background: #fff;
+}
+.work-dialog__btn {
+    width: 44px;
+    height: 44px;
+    border: 1px solid #c9ccd3;
+    border-radius: 50%;
+    background: #fff;
+    color: var(--text-body);
+    font-size: 22px;
+    line-height: 1;
+    cursor: pointer;
+}
+.work-dialog__close { margin-left: auto; font-size: 28px; }
+.work-dialog__count { font: 600 14px "Manrope", system-ui, sans-serif; color: #555; }
+.work-dialog__title { margin: 4px 0; font-size: 30px; }
+.work-dialog__client { margin: 0 0 12px; font: 400 15px "Manrope", system-ui, sans-serif; color: #555; }
+.work-dialog__tags { margin: 0 0 16px; }
+.work-dialog__desc { max-width: 68ch; margin: 0 0 24px; line-height: 1.55; }
+.work-dialog__desc a,
+.work-dialog__case a { color: var(--accent); }
+.work-dialog__media { display: grid; gap: 16px; justify-items: center; }
+.work-dialog__media img { max-width: 100%; height: auto; border-radius: 8px; }
+.work-dialog__media video { max-width: 100%; max-height: 75vh; border-radius: 8px; background: #000; }
+.work-dialog__missing {
+    display: grid;
+    place-items: center;
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    padding: 16px;
+    border-radius: 8px;
+    background: #e9eaee;
+    color: #555;
+    text-align: center;
+}
+.work-dialog__case { margin: 24px 0 0; font: 600 16px "Manrope", system-ui, sans-serif; }
+
+@media (max-width: 760px) {
+    .work-intro { padding-block: 48px 40px; }
+    .work-cases { grid-template-columns: minmax(0, 1fr); }
+    .work-filters { flex-wrap: nowrap; overflow-x: auto; margin-inline: -24px; padding: 6px 24px 10px; }
+    .work-dialog__inner { padding: 0 16px 20px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .work-case, .work-card { transition: none; }
+    .work-case:hover, .work-card:hover { transform: none; }
+}

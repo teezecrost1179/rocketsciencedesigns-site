@@ -1,0 +1,474 @@
+# ======================================================================
+#  WORK PIECES: the grid on /my-work-winnipeg
+# ======================================================================
+#
+#  ORDER = ORDER ON THE PAGE. Strongest and newest go at the top.
+#  To re-rank a piece, cut its block and paste it somewhere else.
+#
+#  Each piece starts with a line beginning "== " followed by its title.
+#  Then "field: value" lines, a blank line, and the description.
+#  Lines starting with # are notes for you. They never appear on the site.
+#
+#  FIELDS (only types and one image/video line are required):
+#    client:  who it was for
+#    types:   one or more, comma-separated:
+#               branding, websites, marketing, print, photography
+#    case:    the case study it belongs to (adds "Part of the ... project →"):
+#               paw-prints, adulting-done-bright, perspective-financial, fxr
+#    status:  write "draft" to hide a piece without deleting it
+#    image:   file in /portfolio. Add more image: lines for more pictures.
+#             Optional per-picture caption/alt:  image: file.jpg | what it shows
+#    video:   file in /portfolio (.mp4). Needs a thumb: line.
+#    thumb:   grid picture. Leave it out for image pieces: it then uses the
+#             first image's name + "-thumb.jpg"
+#             (e.g. image: abc.jpg  ->  thumb: abc-thumb.jpg)
+#    alt:     a short description of the picture, for screen readers and Google
+#    slug:    the piece's link ID. Normally made from the title, e.g.
+#             /my-work-winnipeg#fxr-shopify-migration. Changing a live title
+#             changes its link, so set slug: to the old ID if you rename one.
+#
+#  DESCRIPTION: 1 to 3 sentences. Plain text. Links are allowed:
+#    <a href="https://example.com">text</a>
+#
+#  NEW IMAGES: put the full-size image in /portfolio, then run
+#    php work-content/make-images.php
+#  It makes any missing -thumb.jpg (600x400) and .webp files for you.
+# ======================================================================
+
+# --- Paw Prints: image files below are PLACEHOLDERS until Rob supplies them (see .work-redesign/ASSETS.md) ---
+== Paw Prints Website
+client:  Paw Prints Mobile Veterinary Ultrasound
+types:   websites
+case:    paw-prints
+image:   portfolio-web-pawprints.jpg
+alt:     Paw Prints Mobile Veterinary Ultrasound homepage on desktop and phone
+
+A fast, hand-built site written for the vets who refer to Paw Prints. Every one of the nine services has its own page covering what to expect and how soon results come back, and every page leads to booking.
+
+== Vet Booking & Intake System
+client:  Paw Prints Mobile Veterinary Ultrasound
+types:   websites
+case:    paw-prints
+image:   portfolio-web-pawprints-booking.jpg
+alt:     Paw Prints online booking form for veterinary clinics
+
+One booking flow replaced 11 separate intake forms. Clinics book the appointment, then fill one form per scan, and every answer saves as they type, so a dropped connection never costs a vet their notes.
+
+== BarkFest Calm K9 Corner
+client:  Paw Prints Mobile Veterinary Ultrasound
+types:   print
+case:    paw-prints
+image:   portfolio-event-barkfest-booth.jpg
+alt:     Paw Prints booth at BarkFest with black draping, branded table runners and signage
+
+A trade-show booth with a quiet corner for dogs overwhelmed by a two-day festival. I planned, sourced and produced it, covering the layout, the print and the giveaways.
+
+== FXR Shopify Migration
+client:  FXR
+types:   websites
+image:   portfolio-web-fxrhome.jpg
+alt:     FXR homepage on Shopify showing performance outerwear
+
+We moved FXR’s entire website and its data from Magento to Shopify, and launched in three months.
+
+== Adulting Done Bright Shopify Store
+client:  Adulting Done Bright by Parenity
+types:   websites
+case:    adulting-done-bright
+image:   portfolio-web-adbhome.jpg
+alt:     Adulting Done Bright homepage with product jar and bright citrus colours
+
+The full direct-to-consumer Shopify store, from the theme to the product page, built and customized for Parenity’s Adulting Done Bright.
+
+== Adulting Done Bright Hero Video
+client:  Adulting Done Bright by Parenity
+types:   marketing
+case:    adulting-done-bright
+video:   Adb-Hero-Video-With-End-Text.mp4
+thumb:   portfolio-ad-hero-site-video-thumb.jpg
+alt:     Still from the Adulting Done Bright landing page hero video
+
+The opening video for the Adulting Done Bright landing page. It mixes customer-made clips with footage I shot.
+
+== Adulting Done Bright Landing Page
+client:  Adulting Done Bright by Parenity
+types:   websites
+case:    adulting-done-bright
+image:   portfolio-web-adblanding.jpg
+alt:     Adulting Done Bright landing page with customer video testimonials
+
+A landing page built to sell one product to people who already love coffee, carried by real customer videos.
+
+== Adulting Done Bright Logo
+client:  Adulting Done Bright by Parenity
+types:   branding
+case:    adulting-done-bright
+image:   portfolio-graphics-adblogo.jpg
+alt:     Adulting Done Bright logo
+
+The primary logo: clean and energetic, and built to work on a phone screen as well as a jar label.
+
+== MPG Sport Shopify Migration
+client:  MPG Sport (Mondetta)
+types:   websites
+image:   portfolio-web-mpghome.jpg
+alt:     MPG Sport homepage showing activewear
+
+We moved MPG Sport from SuiteCommerce Advanced to Shopify, and the store has never looked back.
+
+== BARKS + BONES Magazine Ad
+client:  Paw Prints Mobile Veterinary Ultrasound
+types:   print, marketing
+case:    paw-prints
+image:   portfolio-print-pawprints-magazine-ad.jpg
+alt:     Paw Prints print ad in BARKS + BONES magazine
+
+A print ad for the BarkFest issue of BARKS + BONES magazine, plus matching web banners for the BarkFest site.
+
+== Rocket Reception Website
+client:  Rocket Reception
+types:   websites
+image:   portfolio-web-rocketreception.jpg
+alt:     Rocket Reception homepage for an AI phone receptionist
+
+A single-page site for <a href="https://rocketreception.ca" target="_blank" rel="noopener">Rocket Reception</a>, my AI receptionist product. It’s built to convert, with clear calls to action throughout.
+
+== FXR Goggles Email
+client:  FXR
+types:   marketing
+image:   portfolio-email-fxrgoggles.jpg
+alt:     FXR promotional email featuring snowmobile goggles
+
+A seasonal promotional email for FXR’s goggle line.
+
+== Rocket Science Designs Logo, 2016 to 2026
+client:  Rocket Science Designs
+types:   branding
+image:   portfolio-graphics-rocketlogo.jpg | Original 2016 Rocket Science Designs logo
+image:   portfolio-graphics-rocketlogo26.jpg | Refreshed 2026 Rocket Science Designs logo
+thumb:   portfolio-graphics-rocketlogo26-thumb.jpg
+alt:     Rocket Science Designs logo: flat blue rocket beside a red and blue wordmark
+
+The original 2016 mark, above, and the 2026 refresh. The rocket stayed, but it lost the red box and became simple flat shapes, and the heavy italic type became a bold red ROCKET over a lighter blue SCIENCE. It’s cleaner, more modern, and easier to read at small sizes.
+
+== MPG Sport Holiday Email
+client:  MPG Sport (Mondetta)
+types:   marketing
+image:   portfolio-email-mpgxmas.jpg
+alt:     MPG Sport holiday email with falling snow animation
+
+A holiday promotion built and scheduled in Klaviyo. The snow at the top is an animated GIF, so it falls right in the inbox.
+
+== Adulting Done Bright “Sun” Email
+client:  Adulting Done Bright by Parenity
+types:   marketing
+case:    adulting-done-bright
+image:   portfolio-email-adb-sun.jpg
+alt:     Adulting Done Bright email about morning sunlight
+
+Part of the GET BRIGHT email series, which covers natural ways to start the day better. This one is about morning sunlight, with the drink mix as the easy extra step.
+
+== BarkFest Booth Signage
+client:  Paw Prints Mobile Veterinary Ultrasound
+types:   print
+case:    paw-prints
+image:   portfolio-print-pawprints-signage.jpg
+alt:     Paw Prints sandwich board, wooden service signs and branded table runner
+
+An aisle sandwich board to invite people in, wooden signs announcing Holter monitoring and the coming MSK ultrasound service, and printed table runners. Each sign carries a QR code that leads to the website.
+
+== Parenity Logo
+client:  Parenity
+types:   branding
+image:   portfolio-graphics-parenitylogo.jpg
+alt:     Parenity logo
+
+The parent-company mark for Parenity, balancing wellness with modern simplicity.
+
+== In-Store “What It Is” Banner
+client:  Adulting Done Bright by Parenity
+types:   print
+case:    adulting-done-bright
+image:   portfolio-graphics-whatitisbanner.jpg
+alt:     Retail banner explaining what Adulting Done Bright is
+
+An in-store banner that explains the product to shoppers seeing it on the shelf for the first time.
+
+== Energy Ingredients Guide
+client:  Adulting Done Bright by Parenity
+types:   print, marketing
+case:    adulting-done-bright
+image:   portfolio-graphics-energypdf.jpg
+alt:     Cover of a downloadable guide to natural energy ingredients
+
+A quick-reference guide to functional energy ingredients, designed for both print and web. <a href="https://cdn.shopify.com/s/files/1/0611/0337/4414/files/parenity-adb-energy-guide.pdf?v=1749831455" target="_blank" rel="noopener">Download the PDF</a>.
+
+== Product Benefits Illustration
+client:  Adulting Done Bright by Parenity
+types:   print
+case:    adulting-done-bright
+image:   portfolio-graphics-jarrefreshingly.jpg
+alt:     Illustrated Adulting Done Bright jar surrounded by product benefits
+
+Packaging concept art, with the product’s features and benefits laid out around the jar, used as a product image online.
+
+== Peach Mango Ad
+client:  Adulting Done Bright by Parenity
+types:   marketing
+case:    adulting-done-bright
+video:   portfolio-ad-peachhover.mp4
+thumb:   portfolio-ad-peachhover-thumb.jpg
+alt:     Still from an animated Peach Mango flavour ad
+
+A playful animated ad for the Peach Mango flavour.
+
+== Product Benefits Ad
+client:  Adulting Done Bright by Parenity
+types:   marketing
+case:    adulting-done-bright
+video:   broll-benefits-square.mp4
+thumb:   portfolio-ad-brollbenefits-thumb.jpg
+alt:     Still from a square product video ad
+
+A square social ad that pairs product footage with the benefits, one at a time.
+
+== Booth Ultrasound Video Loop
+client:  Paw Prints Mobile Veterinary Ultrasound
+types:   marketing, print
+case:    paw-prints
+video:   pawprints-booth-loop.mp4
+thumb:   portfolio-video-pawprints-loop-thumb.jpg
+alt:     Still from a looping ultrasound video with on-screen captions
+
+A silent, captioned loop for the booth screen, short enough that people walking by see the whole thing.
+
+== Branded Water, Bowls & Stickers
+client:  Paw Prints Mobile Veterinary Ultrasound
+types:   print
+case:    paw-prints
+image:   portfolio-print-pawprints-giveaways.jpg
+alt:     Paw Prints labelled water bottles, collapsible dog bowls and vinyl stickers
+
+Giveaways that solve a real problem at a dog festival: a labelled bottle of water and a collapsible bowl for each dog, plus vinyl stickers for the VIP bags.
+
+== Paw Prints Social Posts
+client:  Paw Prints Mobile Veterinary Ultrasound
+types:   marketing
+case:    paw-prints
+image:   portfolio-social-pawprints.jpg
+alt:     Paw Prints social media post
+
+Posts for Facebook, Instagram and TikTok that show referring clinics, and the pet owners who ask them about it, what a mobile ultrasound visit looks like.
+
+== Sobr Market Launch
+client:  Adulting Done Bright by Parenity
+types:   marketing
+case:    adulting-done-bright
+video:   sobr-market-trip.mp4
+thumb:   portfolio-social-sobr-market-thumb.jpg
+alt:     Adulting Done Bright on the shelf at Sobr Market
+
+A short social video announcing Adulting Done Bright’s arrival in Sobr Market stores.
+
+== New Labels Teaser
+client:  Adulting Done Bright by Parenity
+types:   marketing
+case:    adulting-done-bright
+video:   portfolio-social-newlabels.mp4
+thumb:   portfolio-social-newlabels-thumb.jpg
+alt:     Teaser video still revealing new product labels
+
+A teaser video for the brand’s label refresh.
+
+== Rouge & Browning Collab
+client:  Adulting Done Bright by Parenity
+types:   marketing
+case:    adulting-done-bright
+video:   rouge-browning-re-export.mp4
+thumb:   portfolio-social-rouge-browning-thumb.jpg
+alt:     Social video still from the Rouge & Browning opening
+
+A collaboration post celebrating the opening of Rouge & Browning, with Adulting Done Bright on hand.
+
+== Zero Sugar on My Tongue
+client:  Adulting Done Bright by Parenity
+types:   marketing
+case:    adulting-done-bright
+video:   sugar-on-my-tongue.mp4
+thumb:   portfolio-social-stew-sugar-on-my-tongue-thumb.jpg
+alt:     Vertical social video still set to a trending song
+
+An organic social post built on trending audio, with a little AI-generated video mixed in. Edited in DaVinci Resolve.
+
+== Potato Bacon Soup, Done Right
+client:  Adulting Done Bright by Parenity
+types:   marketing
+case:    adulting-done-bright
+video:   potato-bacon-soup.mp4
+thumb:   portfolio-social-potato-bacon-soup-thumb.jpg
+alt:     Vertical video still of soup being cooked
+
+Leftover soup-making footage, recut with a product twist at the end. Edited in DaVinci Resolve.
+
+== Slow Down
+client:  Adulting Done Bright by Parenity
+types:   marketing
+case:    adulting-done-bright
+video:   life-too-much-this-3.mp4
+thumb:   portfolio-social-slowdown-thumb.jpg
+alt:     Macro video still with an inspirational caption
+
+A calm, inspirational social post built on macro video.
+
+== Jar and Scoop Product Photo
+client:  Adulting Done Bright by Parenity
+types:   photography
+case:    adulting-done-bright
+image:   portfolio-photo-jarscoop.jpg
+alt:     Adulting Done Bright jar with a scoop of drink mix
+
+A clean product shot used across the store, ads and print.
+
+== Jar with Ice Product Photo
+client:  Adulting Done Bright by Parenity
+types:   photography
+case:    adulting-done-bright
+image:   portfolio-photo-jarice.jpg
+alt:     Adulting Done Bright jar styled with ice
+
+A styled shot built around refreshment.
+
+== AA Batteries Product Photo
+client:  Adulting Done Bright by Parenity
+types:   photography
+case:    adulting-done-bright
+image:   portfolio-photo-aabatteries.jpg
+alt:     Pack of AA batteries photographed on a clean background
+
+A crisp shot for an impulse-buy add-on in the Adulting Done Bright store, because even an extra at checkout deserves a good photo.
+
+== Ultimate Sisters: Mystery Light
+client:  Personal project
+types:   marketing
+video:   Ultimate Sisters - Mystery Light.mp4
+thumb:   portfolio-ad-ultimate-sisters.jpg
+alt:     Still from a short family-made mystery film
+
+A short film I made with my daughters. We wrote it at home and shot it across the street, and I edited and composited it in DaVinci Resolve.
+
+== Do All the Things Ad
+client:  Adulting Done Bright by Parenity
+types:   marketing
+case:    adulting-done-bright
+video:   portfolio-ad-doallthethings.mp4
+thumb:   portfolio-ad-doallthethings-thumb.jpg
+alt:     Still from a quick-cut video ad about busy parents
+
+A quick-cut video ad for parents trying to do everything at once.
+
+== Love Coffee Ad
+client:  Adulting Done Bright by Parenity
+types:   marketing
+case:    adulting-done-bright
+video:   portfolio-ad-lovecoffee.mp4
+thumb:   portfolio-ad-lovecoffee-thumb.jpg
+alt:     Still from a video ad aimed at coffee lovers
+
+A/B-test creative aimed at coffee lovers.
+
+== Power Oat Balls
+client:  Adulting Done Bright by Parenity
+types:   marketing
+case:    adulting-done-bright
+video:   power oat balls.mp4
+thumb:   portfolio-social-oatballs-thumb.jpg
+alt:     Vertical video still of a healthy snack recipe
+
+A recipe video for a healthy snack, made for organic reach.
+
+== Embrace the Process
+client:  Adulting Done Bright by Parenity
+types:   marketing
+case:    adulting-done-bright
+video:   portfolio-social-embraceprocess.mp4
+thumb:   portfolio-social-embraceprocess-thumb.jpg
+alt:     Vertical video still of motivational sticky notes
+
+A short motivational video told through sticky notes.
+
+== MPG Sport Leggings Sale Email
+client:  MPG Sport (Mondetta)
+types:   marketing
+image:   portfolio-email-mpgleggings.jpg
+alt:     MPG Sport sale email featuring leggings
+
+A sale announcement designed around one clear call to action.
+
+== Adulting Done Bright “Water” Email
+client:  Adulting Done Bright by Parenity
+types:   marketing
+case:    adulting-done-bright
+image:   portfolio-email-adb-water.jpg
+alt:     Adulting Done Bright email about morning hydration
+
+Another email in the GET BRIGHT series, this one on morning hydration.
+
+== WPG Beauty Demo Site
+client:  Rocket Reception
+types:   websites
+image:   portfolio-web-wpgbeauty.jpg
+alt:     Homepage for a fictional Winnipeg beauty brand
+
+A site for a fictional local beauty brand, built to demo Rocket Reception’s call-me-back and chat features on a realistic small-business site.
+
+# ======================================================================
+#  DRAFTS: hidden until resolved
+# ======================================================================
+
+# DECIDE: on the old page this had the same title as "Zero Sugar on My Tongue",
+# but it is a different video. Give it a real title + description, or delete it.
+== Gilmore Girls Trend Post
+client:  Adulting Done Bright by Parenity
+types:   marketing
+case:    adulting-done-bright
+status:  draft
+video:   social-gilmore-girls.mp4
+thumb:   portfolio-social-stew-gilmore-thumb.jpg
+
+# Waiting on client approval. Rob supplies approved copy. Never "nationwide" or "across Canada".
+== Perspective Financial Website
+client:  Perspective Financial
+types:   websites
+case:    perspective-financial
+status:  draft
+image:   portfolio-web-perspective.jpg
+alt:     Perspective Financial homepage
+
+# Needs: team name (client:), logo file, jersey or apparel mockup, description.
+== Hockey Team Logo
+types:   branding
+status:  draft
+image:   portfolio-graphics-hockeylogo-mockup.jpg | Logo on a hockey jersey
+image:   portfolio-graphics-hockeylogo.jpg | Hockey team logo
+thumb:   portfolio-graphics-hockeylogo-thumb.jpg
+alt:     Hockey team logo on a jersey
+
+# Needs: family approval, and a decision on blurring names and dates.
+== Memorial Design
+client:  Private client
+types:   branding
+status:  draft
+image:   portfolio-graphics-memorial.jpg
+alt:     Custom memorial headstone design
+
+# DECIDE: show automation work? Going live needs an "automation" type added in
+# includes/work-data.php; the Automation filter then appears on its own.
+== Referral Auto-Fill Agent
+client:  Paw Prints Mobile Veterinary Ultrasound
+types:   automation
+case:    paw-prints
+status:  draft
+image:   portfolio-auto-pawprints-autofill.jpg
+alt:     Staff dashboard for reviewing and auto-filling referral forms
+
+Staff used to retype every clinic’s intake form into the referral system by hand. Now a browser agent fills it in for them, and a person reviews it before anything is sent.
