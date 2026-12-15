@@ -24,8 +24,7 @@ $workTypes = [
   'marketing'   => ['label' => 'Marketing & Social', 'service_pages' => ['/email-marketing-winnipeg', '/video-content-winnipeg']],
   'print'       => ['label' => 'Print & Events',     'service_pages' => ['/print-packaging-design-winnipeg']],
   'photography' => ['label' => 'Photography',        'service_pages' => ['/product-photography-winnipeg']],
-  // Uncomment once a live piece uses it (brief: show Automation only when there's work to show):
-  // 'automation' => ['label' => 'Automation',      'service_pages' => ['/ai-automation-api-integrations-winnipeg']],
+  'automation'  => ['label' => 'Automation',         'service_pages' => ['/ai-automation-api-integrations-winnipeg']],
 ];
 
 define('WORK_ROOT', dirname(__DIR__));            // site root

@@ -24,7 +24,7 @@ Later, once those pieces are unblocked:
 | `portfolio-graphics-hockeylogo.jpg`, `portfolio-graphics-hockeylogo-mockup.jpg` (logo on a jersey or apparel) | Hockey logo |
 | `portfolio-graphics-memorial.jpg` | Memorial Design, after family approval |
 | `portfolio-web-perspective.jpg`, `case-perspective-hero.jpg` | Perspective Financial, after client approval |
-| `portfolio-auto-pawprints-autofill.jpg` (staff dashboard screenshot, with no patient data showing) | Automation piece, if you decide to show it |
+| `portfolio-auto-pawprints-autofill.jpg` | Live on the site now (placeholder until supplied). Staff dashboard only, ideally filled with made-up test data rather than blurred real records. No diagnostic portal screens, no address bar |
 
 ## Questions (no rush; the build can go ahead without them)
 
@@ -35,7 +35,7 @@ Each question is also marked in the content files with `// CONFIRM`, `// ROB` or
 3. **Adulting Done Bright:** what years did the work cover?
 4. **Paw Prints:** when did the work start? Was the old site WordPress with Fluent Forms? Is the new booking system live for clinics?
 5. **Paw Prints social:** what did you actually do there?
-6. **Automation:** OK to show the Paw Prints auto-fill agent? That would unlock the Automation filter.
+6. ~~Automation:~~ Decided Dec 14: show it, without naming the portal, tools or model. Worth a quick OK from Leanne.
 7. **BarkFest:** OK to mention the PEMF mats, the Dog Spaw sponsorship and the rescue fundraising?
 8. **Results:** any numbers, or a quote from Leanne, for either case study?
 9. **Gilmore Girls video:** its old title duplicated "Zero Sugar on My Tongue". Give it a real title, or drop it.

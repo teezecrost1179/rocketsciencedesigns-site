@@ -69,6 +69,7 @@ One line near the end of each service page, styled as a text link:
 | /video-content-winnipeg | See video and social work → | /my-work-winnipeg?type=marketing |
 | /print-packaging-design-winnipeg | See print and event work → | /my-work-winnipeg?type=print |
 | /product-photography-winnipeg | See photography → | /my-work-winnipeg?type=photography |
+| /ai-automation-api-integrations-winnipeg | See automation work → | /my-work-winnipeg?type=automation |
 
 ## Meta
 

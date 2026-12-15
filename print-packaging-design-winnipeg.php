@@ -102,6 +102,8 @@ include 'header.php';
                 out cleanly and print-ready without the usual headaches.
             </p>
 
+            <p><a href="/my-work-winnipeg?type=print" style="color:var(--accent);font-weight:700">See print and event work &rarr;</a></p>
+
         </div>
     </section>
 

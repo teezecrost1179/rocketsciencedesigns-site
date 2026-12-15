@@ -148,6 +148,6 @@ echo work_warnings_html();
 </dialog>
 
 <script type="application/json" id="work-data"><?= json_encode($detail, JSON_HEX_TAG | JSON_HEX_AMP | JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_INVALID_UTF8_SUBSTITUTE) ?></script>
-<script src="/assets/work.js?v=1" defer></script>
+<script src="/assets/work.js?v=2" defer></script>
 
 <?php include __DIR__ . '/footer.php'; ?>

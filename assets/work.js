@@ -181,7 +181,9 @@
   dialog.querySelector('[data-action="next"]').addEventListener('click', function () { step(1); });
   dialog.querySelector('[data-action="close"]').addEventListener('click', function () { dialog.close(); });
 
-  dialog.addEventListener('keydown', function (e) {
+  // On the document, not the dialog: after opening from a shared link, focus can sit on <body>.
+  document.addEventListener('keydown', function (e) {
+    if (!dialog.open || e.altKey || e.ctrlKey || e.metaKey) return;
     if (e.target.tagName === 'VIDEO') return; // arrows seek the video
     if (e.key === 'ArrowLeft') { e.preventDefault(); step(-1); }
     if (e.key === 'ArrowRight') { e.preventDefault(); step(1); }

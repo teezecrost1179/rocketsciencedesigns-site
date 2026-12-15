@@ -80,6 +80,8 @@ include 'header.php';
                 Contact me and I’ll send you a quick questionnaire so we understand your project. Then we’ll map out exactly what you need—no fluff, no pressure, just a website that works.
             </p>
 
+            <p><a href="/my-work-winnipeg?type=websites" style="color:var(--accent);font-weight:700">See website work &rarr;</a></p>
+
         </div>
     </section>
 

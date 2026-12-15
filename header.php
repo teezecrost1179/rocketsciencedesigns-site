@@ -3,6 +3,8 @@
 <head>
 <?php $metaDescription = $metaDescription ?? $pageDescription ?? null; ?>
     <meta charset="UTF-8">
+    <!-- Set before first paint, so the mobile menu never draws open and then collapses -->
+    <script>document.documentElement.classList.add('has-js');</script>
     <title><?= htmlspecialchars($pageTitle ?? 'Web Design, Shopify & Automation Winnipeg | Rocket Science Designs') ?></title>
 
     <!-- Google Analytics -->

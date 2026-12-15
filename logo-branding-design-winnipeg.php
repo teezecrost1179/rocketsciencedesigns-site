@@ -91,6 +91,8 @@ include 'header.php';
                 Reach out and I’ll send a short brand questionnaire to kick things off. From there, we’ll connect and map out
                 exactly what your business needs—no fluff, no pressure, just a smart identity built to last.
             </p>
+
+            <p><a href="/my-work-winnipeg?type=branding" style="color:var(--accent);font-weight:700">See branding work &rarr;</a></p>
             
 
         </div>

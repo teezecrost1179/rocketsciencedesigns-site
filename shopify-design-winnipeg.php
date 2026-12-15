@@ -79,6 +79,8 @@ include 'header.php';
                 Then we’ll map out the smartest, cleanest way forward.
             </p>
 
+            <p><a href="/my-work-winnipeg?type=websites" style="color:var(--accent);font-weight:700">See Shopify work &rarr;</a></p>
+
         </div>
     </section>
 

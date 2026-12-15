@@ -54,6 +54,15 @@ alt:     Paw Prints online booking form for veterinary clinics
 
 One booking flow replaced 11 separate intake forms. Clinics book the appointment, then fill one form per scan, and every answer saves as they type, so a dropped connection never costs a vet their notes.
 
+== Staff Dashboard & Auto-Fill
+client:  Paw Prints Mobile Veterinary Ultrasound
+types:   automation
+case:    paw-prints
+image:   portfolio-auto-pawprints-autofill.jpg
+alt:     Paw Prints staff dashboard for bookings, with client details obscured
+
+Staff manage bookings in a private dashboard, and an assistant types each one into the specialists’ portal for them. Client details are held back from the AI, and a person checks everything before it’s sent.
+
 == BarkFest Calm K9 Corner
 client:  Paw Prints Mobile Veterinary Ultrasound
 types:   print
@@ -460,15 +469,3 @@ types:   branding
 status:  draft
 image:   portfolio-graphics-memorial.jpg
 alt:     Custom memorial headstone design
-
-# DECIDE: show automation work? Going live needs an "automation" type added in
-# includes/work-data.php; the Automation filter then appears on its own.
-== Referral Auto-Fill Agent
-client:  Paw Prints Mobile Veterinary Ultrasound
-types:   automation
-case:    paw-prints
-status:  draft
-image:   portfolio-auto-pawprints-autofill.jpg
-alt:     Staff dashboard for reviewing and auto-filling referral forms
-
-Staff used to retype every clinic’s intake form into the referral system by hand. Now a browser agent fills it in for them, and a person reviews it before anything is sent.

@@ -88,6 +88,8 @@ include 'header.php';
                 there, we’ll put together a plan that gets you clean, professional product photos without the headaches.
             </p>
 
+            <p><a href="/my-work-winnipeg?type=photography" style="color:var(--accent);font-weight:700">See photography &rarr;</a></p>
+
         </div>
     </section>
 

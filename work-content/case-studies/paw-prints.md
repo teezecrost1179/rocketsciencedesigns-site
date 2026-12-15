@@ -13,7 +13,7 @@ client:      Paw Prints Mobile Veterinary Ultrasound
 short:       Paw Prints
 what:        Mobile ultrasound and echocardiography for veterinary clinics across Manitoba.
 result:      A new website, one booking system in place of 11 forms, and a calm corner for dogs at BarkFest.
-tags:        Website, Booking system, Social, Events & print
+tags:        Website, Booking system, Automation, Social, Events & print
 // CONFIRM: start month, or a range if the work began in 2025
 year:        2026
 live:        https://pawprintsmobile.com
@@ -42,11 +42,18 @@ I rebuilt pawprintsmobile.com by hand, so it's fast and easy for the team to upd
 
 One booking flow replaced the 11 forms. A clinic books the appointment first, then fills in one short form per scan. Those forms are built from shared building blocks, so they can't drift apart again. Every answer saves as the vet types, so a dropped connection never costs them a long patient history, and staff see every appointment in one dashboard instead of an inbox.
 // CONFIRM: the new booking system is live for clinics.
-// DECIDE: add this if you're happy to show the automation (it also unlocks the Automation filter):
-//   Behind the dashboard, a browser agent now fills each clinic's intake into the referral system,
-//   a job staff used to retype by hand, and a person checks it before it's sent.
 
 @piece Vet Booking & Intake System
+
+### Behind the scenes
+
+Bookings land in a private staff dashboard, where the team confirms times and follows each appointment through. The last step used to be retyping everything into the diagnostic portal the specialists use. Now an assistant fills it in for them.
+
+- AI works out which answer belongs in which field, so the assistant can adapt when the portal changes.
+- Client and patient details are held back from the AI. It needs to know where things go, not who they're about.
+- Staff check the filled pages and press submit themselves.
+
+@piece Staff Dashboard & Auto-Fill
 
 ### Social media
 

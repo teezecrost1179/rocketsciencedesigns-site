@@ -103,6 +103,8 @@ include 'header.php';
                 cleanest way to produce the video content your brand needs.
             </p>
 
+            <p><a href="/my-work-winnipeg?type=marketing" style="color:var(--accent);font-weight:700">See video and social work &rarr;</a></p>
+
         </div>
     </section>
 

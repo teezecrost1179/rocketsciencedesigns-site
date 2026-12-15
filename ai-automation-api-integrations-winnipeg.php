@@ -103,6 +103,8 @@ include 'header.php';
                 Reach out and we&rsquo;ll map out what&rsquo;s possible&mdash;no overpromising, just practical systems
                 built to save you time.
             </p>
+
+            <p><a href="/my-work-winnipeg?type=automation" style="color:var(--accent);font-weight:700">See automation work &rarr;</a></p>
         </div>
     </section>
 
