@@ -61,7 +61,7 @@ case:    paw-prints
 image:   portfolio-auto-pawprints-autofill.jpg
 alt:     Paw Prints staff dashboard for bookings, with client details obscured
 
-Staff manage bookings in a private dashboard, and an assistant types each one into the specialists’ portal for them. Client details are held back from the AI, and a person checks everything before it’s sent.
+Staff manage bookings in a private dashboard, and an automated tool types each one into the specialists’ portal for them. A person checks everything before it’s sent. AI only helps match up the fields, and never sees who a booking is for.
 
 == BarkFest Calm K9 Corner
 client:  Paw Prints Mobile Veterinary Ultrasound
