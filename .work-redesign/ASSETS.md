@@ -2,15 +2,14 @@
 
 Drop images into `/portfolio` using the exact filenames below, then run `php work-content/make-images.php`. It makes the thumbnails and WebP versions for you. Until a file arrives, the page shows a labelled placeholder box.
 
+**Done Dec 14:** `case-pawprints-hero.jpg`, `portfolio-web-pawprints.jpg` and `portfolio-web-pawprints-booking.jpg`, composed from live screenshots of pawprintsmobile.com. Replace any of them by saving your own file under the same name and deleting its `-thumb.jpg`.
+
 Full-size images: about 1600 px on the long side, JPG. Any aspect ratio works for full-size images, because the grid crops thumbnails to 3:2.
 
 ## Images and video
 
 | Filename | What it should show | Needed for |
 | --- | --- | --- |
-| `case-pawprints-hero.jpg` | Best single image of the Paw Prints work: booth photo, or the site on a laptop and phone | Paw Prints case study hero, featured card |
-| `portfolio-web-pawprints.jpg` | Homepage plus a service page, desktop and mobile. **Claude can take these screenshots.** | Grid + case study |
-| `portfolio-web-pawprints-booking.jpg` | Booking form, plus a service intake form if possible. **Claude can screenshot these**, with a test clinic if you allow it | Grid + case study |
 | `portfolio-event-barkfest-booth.jpg` | The booth at BarkFest, ideally with the Calm K9 Corner and a dog in it | Grid + case study |
 | `portfolio-print-pawprints-signage.jpg` | Sandwich board, MSK and Holter signs, table runner: one photo or a collage | Grid + case study |
 | `portfolio-print-pawprints-magazine-ad.jpg` | The BARKS + BONES ad artwork, or a photo of it in the magazine | Grid + case study |

@@ -34,7 +34,7 @@ Then, in 2026, Paw Prints signed on for BarkFest, a two-day dog festival, with a
 
 ### Website
 
-I rebuilt pawprintsmobile.com by hand, so it's fast and easy for the team to update. It's written for referring vets: each of the nine services has its own page covering what the scan is for, how to prepare, and how quickly reports come back (24 to 48 hours). Every page leads to booking.
+I rebuilt pawprintsmobile.com by hand, so it's fast and easy for the team to update. It's written for referring vets: one services page walks through all nine types of exam, from abdominal ultrasound to pregnancy scans, each leading to booking. Interpreted reports come back within 24 to 48 hours.
 
 @piece Paw Prints Website
 

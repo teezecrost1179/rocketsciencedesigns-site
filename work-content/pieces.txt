@@ -43,7 +43,7 @@ case:    paw-prints
 image:   portfolio-web-pawprints.jpg
 alt:     Paw Prints Mobile Veterinary Ultrasound homepage on desktop and phone
 
-A fast, hand-built site written for the vets who refer to Paw Prints. Every one of the nine services has its own page covering what to expect and how soon results come back, and every page leads to booking.
+A fast, hand-built site written for the vets who refer to Paw Prints. The services page walks through all nine types of exam, and each one leads straight to booking.
 
 == Vet Booking & Intake System
 client:  Paw Prints Mobile Veterinary Ultrasound

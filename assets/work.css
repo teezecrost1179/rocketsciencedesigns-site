@@ -213,3 +213,72 @@ body:has(.work-dialog[open]) { overflow: hidden; }
     .work-case, .work-card { transition: none; }
     .work-case:hover, .work-card:hover { transform: none; }
 }
+
+/* ---------- Case study pages ---------- */
+.case-wrap { max-width: 1080px; }
+.case-hero { padding-block: 72px 48px; }
+.case-result { font-size: 24px; line-height: 1.45; }
+.case-hero .case-result { color: var(--text-body); }
+.case-hero__image { margin-block: 32px; }
+.case-hero__image picture { display: block; }
+.case-hero__img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 640px;
+    object-fit: cover;
+    object-position: top center;
+    border-radius: 14px;
+}
+.case-snapshot { display: flex; flex-wrap: wrap; gap: 24px 56px; margin: 0; }
+.case-snapshot dt {
+    margin-bottom: 8px;
+    font: 700 13px "Manrope", system-ui, sans-serif;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: #555;
+}
+.case-snapshot dd { margin: 0; }
+.case-snapshot a { color: var(--accent); }
+
+.case-body > h2 { margin: 56px 0 16px; font-size: 34px; }
+.case-body > h2:first-child { margin-top: 0; }
+.case-body > h3 { margin: 40px 0 12px; }
+.case-body > p, .case-body > ul { max-width: 68ch; line-height: 1.6; }
+.case-body > ul { color: var(--text-muted); }
+.case-body li { margin-bottom: 8px; }
+.case-body a { color: var(--accent); }
+.case-body blockquote { margin: 24px 0; padding-left: 20px; border-left: 4px solid var(--accent); }
+
+.work-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+    gap: 24px;
+    align-items: start;
+    margin: 24px 0 8px;
+}
+.work-figure { margin: 0; text-align: center; }
+.work-figure picture, .work-figure__zoom { display: block; }
+.work-figure__img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 560px;
+    object-fit: cover;
+    object-position: top center;
+    border-radius: 10px;
+}
+.work-figure video { display: block; max-width: 100%; max-height: 560px; margin-inline: auto; border-radius: 10px; background: #000; }
+.work-figure figcaption { margin-top: 8px; font: 400 14px/1.4 "Manrope", system-ui, sans-serif; color: #555; }
+
+.case-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 16px;
+    padding-block: 32px;
+    font: 700 17px "Manrope", system-ui, sans-serif;
+}
+.case-nav a { color: var(--accent); text-decoration: none; }
+.case-nav a:hover { text-decoration: underline; }
+.case-draft { margin: 0; padding: 10px; background: #fff4d6; text-align: center; font: 700 15px monospace; }

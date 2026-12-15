@@ -39,3 +39,9 @@ function work_picture(string $path, string $alt, string $class, bool $lazy = tru
        . ($lazy ? ' loading="lazy"' : '') . ' decoding="async">'
        . '</picture>';
 }
+
+
+/** True on a development machine, where drafts and warnings may be shown. */
+function work_is_local(): bool {
+  return PHP_SAPI === 'cli-server' || preg_match('/^(localhost|127\.0\.0\.1)(:\d+)?$/', $_SERVER['HTTP_HOST'] ?? '') === 1;
+}

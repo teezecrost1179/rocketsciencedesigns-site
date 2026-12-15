@@ -4,7 +4,7 @@ require_once __DIR__ . '/includes/work-render.php';
 
 $pageTitle       = 'Work & Case Studies | Rocket Science Designs, Winnipeg';
 $metaDescription = 'Case studies and selected work from Rocket Science Designs: websites, Shopify builds, branding, email, video, print and events for Winnipeg and Manitoba businesses.';
-$extraHead       = '<link rel="stylesheet" href="/assets/work.css?v=1">';
+$extraHead       = '<link rel="stylesheet" href="/assets/work.css?v=2">';
 
 // Only offer filters that have at least one live piece.
 $usedTypes = [];
