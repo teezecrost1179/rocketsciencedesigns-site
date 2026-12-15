@@ -260,14 +260,45 @@ alt:     Paw Prints labelled water bottles, collapsible dog bowls and vinyl stic
 
 Giveaways that solve a real problem at a dog festival: a labelled bottle of water and a collapsible bowl for each dog, plus vinyl stickers for the VIP bags.
 
-== Paw Prints Social Posts
+== Gertie: Adopt an Older Pet
 client:  Paw Prints Mobile Veterinary Ultrasound
 types:   marketing
 case:    paw-prints
-image:   portfolio-social-pawprints.jpg
-alt:     Paw Prints social media post
+video:   pawprints-reel-gertie.mp4 | portfolio-video-pawprints-gertie.jpg
+thumb:   portfolio-video-pawprints-gertie-thumb.jpg
+alt:     Gertie, a senior dog, in the Adopt an Older Pet Month reel
 
-Posts for Facebook, Instagram and TikTok that show referring clinics, and the pet owners who ask them about it, what a mobile ultrasound visit looks like.
+For Adopt an Older Pet Month: the story of Gertie, a dog Paw Prints’ owner rescued, who became the first guest at Willow Tree Home, a foster home for elderly dogs.
+
+== Zeus the Bearded Dragon’s Cardiac Scan
+client:  Paw Prints Mobile Veterinary Ultrasound
+types:   marketing
+case:    paw-prints
+video:   pawprints-reel-zeus.mp4 | portfolio-video-pawprints-zeus.jpg
+thumb:   portfolio-video-pawprints-zeus-thumb.jpg
+alt:     Zeus, a bearded dragon, during a cardiac ultrasound
+
+A walk through a cardiac scan of Zeus, a bearded dragon, and the reasoning it takes to match an unfamiliar ultrasound image to the way textbooks illustrate it.
+
+== Paw Prints BarkFest Reel
+client:  Paw Prints Mobile Veterinary Ultrasound
+types:   marketing
+case:    paw-prints
+video:   pawprints-reel-barkfest.mp4 | portfolio-video-pawprints-barkfest.jpg
+thumb:   portfolio-video-pawprints-barkfest-thumb.jpg
+alt:     Still from the Paw Prints BarkFest reel
+
+A reel for Paw Prints’ appearance at BarkFest.
+
+== Vet Tech Appreciation Reel
+client:  Paw Prints Mobile Veterinary Ultrasound
+types:   marketing
+case:    paw-prints
+video:   pawprints-reel-vettech.mp4 | portfolio-video-pawprints-vettech.jpg
+thumb:   portfolio-video-pawprints-vettech-thumb.jpg
+alt:     Still from the vet tech appreciation reel
+
+A reel celebrating vet techs and the work they do.
 
 == Sobr Market Launch
 client:  Adulting Done Bright by Parenity

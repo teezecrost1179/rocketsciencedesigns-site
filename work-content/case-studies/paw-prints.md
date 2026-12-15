@@ -55,10 +55,12 @@ AI does have one narrow job: working out how the booking fields relate to the fi
 
 ### Social media
 
-Posts for Facebook, Instagram and TikTok that show what a mobile ultrasound visit looks like, both for clinic teams and for the pet owners who ask their vet about it.
-// ROB: what you actually did here: formats, how often, any standout post.
+Short videos (reels) that show the people and patients behind the scans. Two are the centrepieces: Gertie's story for Adopt an Older Pet Month, and a walk through a cardiac scan of Zeus, a bearded dragon. There are also reels for BarkFest and for vet tech appreciation.
 
-@piece Paw Prints Social Posts
+@piece Gertie: Adopt an Older Pet
+@piece Zeus the Bearded Dragon’s Cardiac Scan
+@piece Paw Prints BarkFest Reel
+@piece Vet Tech Appreciation Reel
 
 ### Trade show: BarkFest 2026
 

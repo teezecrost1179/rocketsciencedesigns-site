@@ -15,7 +15,10 @@ Full-size images: about 1600 px on the long side, JPG. Any aspect ratio works fo
 | `portfolio-print-pawprints-magazine-ad.jpg` | The BARKS + BONES ad artwork, or a photo of it in the magazine | Grid + case study |
 | `portfolio-print-pawprints-giveaways.jpg` | Labelled water bottle, collapsible bowl and stickers together | Grid + case study |
 | `pawprints-booth-loop.mp4` + `portfolio-video-pawprints-loop-thumb.jpg` | The booth ultrasound loop, and a still from it (600×400). Upload the mp4 to the server like your other videos; mp4 files aren't in git | Grid + case study |
-| `portfolio-social-pawprints.jpg` | 3 or 4 Paw Prints posts arranged as a grid | Grid + case study |
+| `pawprints-reel-gertie.mp4` + `portfolio-video-pawprints-gertie.jpg` | The reel (Gertie: Adopt an Older Pet), and a full-frame still from it. The grid thumbnail is made for you; upload the mp4 to the server too | Grid + case study |
+| `pawprints-reel-zeus.mp4` + `portfolio-video-pawprints-zeus.jpg` | The reel (Zeus the Bearded Dragon’s Cardiac Scan), and a full-frame still from it. The grid thumbnail is made for you; upload the mp4 to the server too | Grid + case study |
+| `pawprints-reel-barkfest.mp4` + `portfolio-video-pawprints-barkfest.jpg` | The reel (Paw Prints BarkFest Reel), and a full-frame still from it. The grid thumbnail is made for you; upload the mp4 to the server too | Grid + case study |
+| `pawprints-reel-vettech.mp4` + `portfolio-video-pawprints-vettech.jpg` | The reel (Vet Tech Appreciation Reel), and a full-frame still from it. The grid thumbnail is made for you; upload the mp4 to the server too | Grid + case study |
 
 Later, once those pieces are unblocked:
 
@@ -34,7 +37,7 @@ Each question is also marked in the content files with `// CONFIRM`, `// ROB` or
 2. **Adulting Done Bright store:** is it still live? If so, at which address? Both parenity.com and adultingdonebright.com timed out from here.
 3. **Adulting Done Bright:** what years did the work cover?
 4. **Paw Prints:** when did the work start? Was the old site WordPress with Fluent Forms? Is the new booking system live for clinics?
-5. **Paw Prints social:** what did you actually do there?
+5. ~~Paw Prints social:~~ Answered Dec 14: four reels, no still posts.
 6. ~~Automation:~~ Decided Dec 14: show it, without naming the portal, tools or model. Worth a quick OK from Leanne.
 7. **BarkFest:** OK to mention the PEMF mats, the Dog Spaw sponsorship and the rescue fundraising?
 8. **Results:** any numbers, or a quote from Leanne, for either case study?
