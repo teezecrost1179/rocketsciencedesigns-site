@@ -50,7 +50,7 @@ One booking flow replaced the 11 forms. A clinic books the appointment first, th
 Bookings land in a private staff dashboard, where the team confirms times and follows each appointment through. The last step used to be retyping everything into the diagnostic portal the specialists use. Now an assistant fills it in for them.
 
 - AI works out which answer belongs in which field, so the assistant can adapt when the portal changes.
-- Client and patient details are held back from the AI. It needs to know where things go, not who they're about.
+- Names, contact details and clinical notes are held back from the AI. It needs to know where things go, not who they're about.
 - Staff check the filled pages and press submit themselves.
 
 @piece Staff Dashboard & Auto-Fill
