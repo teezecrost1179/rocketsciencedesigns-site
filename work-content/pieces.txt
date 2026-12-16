@@ -58,7 +58,9 @@ One booking flow replaced 11 separate intake forms. Clinics book the appointment
 client:  Paw Prints Mobile Veterinary Ultrasound
 types:   automation
 case:    paw-prints
-image:   portfolio-auto-pawprints-autofill.jpg
+image:   portfolio-auto-pawprints-autofill.jpg | Staff dashboard, with client details obscured
+image:   portfolio-auto-pawprints-autofill-ready.jpg | The prompt staff see before auto-fill runs: review the page, then click Fill Fields
+thumb:   portfolio-auto-pawprints-autofill-thumb.jpg
 alt:     Paw Prints staff dashboard for bookings, with client details obscured
 
 Staff manage bookings in a private dashboard, and an automated tool types each one into the specialists’ portal for them. A person checks everything before it’s sent. AI only helps match up the fields, and never sees who a booking is for.
