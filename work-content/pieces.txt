@@ -247,7 +247,7 @@ A square social ad that pairs product footage with the benefits, one at a time.
 client:  Paw Prints Mobile Veterinary Ultrasound
 types:   marketing, print
 case:    paw-prints
-video:   pawprints-booth-loop.mp4
+video:   pawprints-booth-loop.mp4 | portfolio-video-pawprints-loop.jpg
 thumb:   portfolio-video-pawprints-loop-thumb.jpg
 alt:     Still from a looping ultrasound video with on-screen captions
 
