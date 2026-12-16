@@ -69,7 +69,7 @@ Staff manage bookings in a private dashboard, and an automated tool types each o
 client:  Paw Prints Mobile Veterinary Ultrasound
 types:   print
 case:    paw-prints
-image:   portfolio-event-barkfest-booth.jpg
+image:   portfolio-pawprints-barkfest-booth.jpg
 alt:     Paw Prints booth at BarkFest with black draping, branded table runners and signage
 
 A trade-show booth with a quiet corner for dogs overwhelmed by a two-day festival. I planned, sourced and produced it, covering the layout, the print and the giveaways.
@@ -257,7 +257,10 @@ A silent, captioned loop for the booth screen, short enough that people walking 
 client:  Paw Prints Mobile Veterinary Ultrasound
 types:   print
 case:    paw-prints
-image:   portfolio-print-pawprints-giveaways.jpg
+image:   portfolio-pawprints-barkfest-water-bottle.jpg | Branded water bottle
+image:   portfolio-print-pawprints-giveaways-bowls.jpg | Collapsible dog bowls with the logo
+image:   portfolio-print-pawprints-giveaways-stickers.jpg | Vinyl stickers, with the QR code sign behind
+thumb:   portfolio-pawprints-barkfest-water-bottle-thumb.jpg
 alt:     Paw Prints labelled water bottles, collapsible dog bowls and vinyl stickers
 
 Giveaways that solve a real problem at a dog festival: a labelled bottle of water and a collapsible bowl for each dog, plus vinyl stickers for the VIP bags.
@@ -515,10 +518,13 @@ image:   portfolio-graphics-hockeylogo.jpg | Hockey team logo
 thumb:   portfolio-graphics-hockeylogo-thumb.jpg
 alt:     Hockey team logo on a jersey
 
-# Needs: family approval, and a decision on blurring names and dates.
+# Needs: family OK to show these. The two designs carry no names or dates, so no blurring is needed.
 == Memorial Design
 client:  Private client
 types:   branding
 status:  draft
-image:   portfolio-graphics-memorial.jpg
-alt:     Custom memorial headstone design
+image:   portfolio-graphics-memorial.jpg | Two memorial designs, side by side
+image:   headstone-hockey-wheat.jpg | Wheat and a hockey stick
+image:   headstone-rn-lillies.jpg | Lilies above a nursing emblem
+thumb:   portfolio-graphics-memorial-thumb.jpg
+alt:     Custom memorial headstone designs
