@@ -4,27 +4,23 @@
 // =====================================================================
 status:      live
 order:       3
-client:      Adulting Done Bright by Parenity
+client:      Adulting Done Bright by Parenity (my own brand)
 short:       Adulting Done Bright
 what:        A natural energy drink mix for busy, tired adults.
-result:      Brand, Shopify store, emails, video and social for a new drink, all from one studio.
+result:      My own drink brand, built end to end: logo, Shopify store, emails, video and social.
 tags:        Branding, Shopify, Email, Video & social, Photography
-// ROB: years, e.g. 2022 to 2025
+// CONFIRM: years the brand was active, e.g. 2022 to 2025. Left blank, so the snapshot hides it.
 year:
 // CONFIRM: parenity.com and adultingdonebright.com timed out from here on 14 Dec.
 // If the store is closed, leave live: empty and the snapshot shows "Store no longer live".
 live:
 hero:        portfolio-web-adbhome.jpg
 meta title:  Adulting Done Bright Case Study: Brand, Shopify & Content | Rocket Science Designs
-meta description: Logo, Shopify store, landing page, email series, video and social for Parenity's Adulting Done Bright energy drink mix, all from one Winnipeg studio.
+meta description: Logo, Shopify store, landing page, email series, video and social for Adulting Done Bright, my own energy drink mix brand, built end to end.
 ---
-// ROB: one question that changes the framing. Is Parenity your own company, or a client?
-// If it's yours, say "my own brand", and this becomes a story about building a brand
-// end to end, which is arguably even stronger.
-
 ## The challenge
 
-Adulting Done Bright was a new product in a crowded aisle: a natural energy drink mix for tired adults, going up against the coffee they already love. It needed everything at once, from a name on a label to a store that sells, plus a steady stream of content to keep people coming back. And it all had to look like one brand.
+Adulting Done Bright is my own brand, from Parenity, a separate business from Rocket Science Designs. It was a new product in a crowded aisle: a natural energy drink mix for tired adults, going up against the coffee they already love. It needed everything at once, from a name on a label to a store that sells, plus a steady stream of content to keep people coming back. And it all had to look like one brand, with nobody else to build it.
 
 ## What I did
 
@@ -64,6 +60,7 @@ Paid ads in square and horizontal formats (product benefits, Peach Mango, coffee
 @piece New Labels Teaser
 @piece Rouge & Browning Collab
 @piece Zero Sugar on My Tongue
+@piece Gilmore Girls Social Trend Video
 
 ### Photography
 
@@ -75,6 +72,4 @@ Product photography for the store, ads and print, from the hero jar shots to the
 
 ## Results
 
-// ROB: anything real: landing page conversion rate, email open or click rates, retail
-// stockists gained (Sobr Market), or a quote. Until then, this fallback is used:
 One person carried the brand from logo to retail shelf, so every touchpoint, from the jar to the inbox, looks like it came from the same place. Because it did.

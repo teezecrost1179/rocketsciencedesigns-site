@@ -80,7 +80,7 @@ types:   websites
 image:   portfolio-web-fxrhome.jpg
 alt:     FXR homepage on Shopify showing performance outerwear
 
-We moved FXR’s entire website and its data from Magento to Shopify, and launched in three months.
+A fast three-month replatform: we moved FXR’s entire website and its data from Magento to Shopify, and launched on schedule.
 
 == Adulting Done Bright Shopify Store
 client:  Adulting Done Bright by Parenity
@@ -361,6 +361,16 @@ alt:     Vertical social video still set to a trending song
 
 An organic social post built on trending audio, with a little AI-generated video mixed in. Edited in DaVinci Resolve.
 
+== Gilmore Girls Social Trend Video
+client:  Adulting Done Bright by Parenity
+types:   marketing
+case:    adulting-done-bright
+video:   social-gilmore-girls.mp4
+thumb:   portfolio-social-stew-gilmore-thumb.jpg
+alt:     Still from a vertical social video built on a Gilmore Girls trend
+
+A vertical social video for Adulting Done Bright that rides a Gilmore Girls trend.
+
 == Potato Bacon Soup, Done Right
 client:  Adulting Done Bright by Parenity
 types:   marketing
@@ -485,16 +495,6 @@ A site for a fictional local beauty brand, built to demo Rocket Reception’s ca
 # ======================================================================
 #  DRAFTS: hidden until resolved
 # ======================================================================
-
-# DECIDE: on the old page this had the same title as "Zero Sugar on My Tongue",
-# but it is a different video. Give it a real title + description, or delete it.
-== Gilmore Girls Trend Post
-client:  Adulting Done Bright by Parenity
-types:   marketing
-case:    adulting-done-bright
-status:  draft
-video:   social-gilmore-girls.mp4
-thumb:   portfolio-social-stew-gilmore-thumb.jpg
 
 # Waiting on client approval. Rob supplies approved copy. Never "nationwide" or "across Canada".
 == Perspective Financial Website
