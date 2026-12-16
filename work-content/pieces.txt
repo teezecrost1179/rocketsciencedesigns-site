@@ -262,6 +262,17 @@ alt:     Paw Prints labelled water bottles, collapsible dog bowls and vinyl stic
 
 Giveaways that solve a real problem at a dog festival: a labelled bottle of water and a collapsible bowl for each dog, plus vinyl stickers for the VIP bags.
 
+== Business Cards
+client:  Paw Prints Mobile Veterinary Ultrasound
+types:   print
+case:    paw-prints
+image:   portfolio-print-pawprints-cards.jpg | Front and back of the business card
+image:   portfolio-print-pawprints-cards-front.jpg | Front: the logo over a soft, fur-textured background
+image:   portfolio-print-pawprints-cards-back.jpg | Back: contact details and a QR code to the website
+alt:     Paw Prints business cards, front and back, with rounded corners
+
+Business cards printed with a soft velvet finish and cut with rounded corners. The back carries the contact details and a QR code to the website.
+
 == Gertie: Adopt an Older Pet
 client:  Paw Prints Mobile Veterinary Ultrasound
 types:   marketing

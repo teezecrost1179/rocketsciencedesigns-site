@@ -62,6 +62,10 @@ Short videos (reels) that show the people and patients behind the scans. Two are
 @piece Paw Prints BarkFest Reel
 @piece Vet Tech Appreciation Reel
 
+### Business cards
+
+@piece Business Cards
+
 ### Trade show: BarkFest 2026
 
 BarkFest is a weekend dog festival at Red River Exhibition Park, and it's a lot for some dogs. So instead of a standard booth, Paw Prints built a Calm K9 Corner: half of their 10-by-10 space was curtained off as a quiet spot where overwhelmed dogs could settle on mats, with calming music and complimentary mini massage sessions.
