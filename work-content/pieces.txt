@@ -183,7 +183,11 @@ Part of the GET BRIGHT email series, which covers natural ways to start the day 
 client:  Paw Prints Mobile Veterinary Ultrasound
 types:   print
 case:    paw-prints
-image:   portfolio-print-pawprints-signage.jpg
+image:   portfolio-print-pawprints-signage.jpg | The aisle sandwich board and two service signs
+image:   portfolio-print-pawprints-signage-sandwich-board.jpg | Sandwich board: the Calm K9 Corner
+image:   portfolio-print-pawprints-signage-holter.jpg | Holter monitoring sign
+image:   portfolio-print-pawprints-signage-msk.jpg | Musculoskeletal ultrasound sign
+image:   portfolio-print-pawprints-signage-table-runner.jpg | Printed table runner
 alt:     Paw Prints sandwich board, wooden service signs and branded table runner
 
 An aisle sandwich board to invite people in, wooden signs announcing Holter monitoring and the coming MSK ultrasound service, and printed table runners. Each sign carries a QR code that leads to the website.
@@ -516,10 +520,11 @@ client:  Winnipeg Whiteout
 types:   branding
 image:   winnipeg-whiteout-10in.jpg | The final crest
 image:   winnipeg-whiteout-jerseys-options.jpg | Six directions presented before the crest was chosen
+image:   winnipeg-whiteout-jersey-mockup.jpg | Jersey mockup only, not the final jersey
 thumb:   winnipeg-whiteout-10in-thumb.jpg
 alt:     Winnipeg Whiteout hockey team crest, a W over a compass star in teal and pink
 
-A team crest for the Winnipeg Whiteout: a bold W over a compass star, ringed in teal and pink. I presented six directions before the final crest was chosen.
+A team crest for the Winnipeg Whiteout: a bold W over a compass star, ringed in teal and pink. I presented six directions before the final crest was chosen. The jersey image is a mockup only.
 
 == Memorial Design
 client:  Private client
