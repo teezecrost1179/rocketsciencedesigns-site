@@ -305,7 +305,7 @@ video:   pawprints-reel-barkfest.mp4 | portfolio-video-pawprints-barkfest.jpg
 thumb:   portfolio-video-pawprints-barkfest-thumb.jpg
 alt:     Still from the Paw Prints BarkFest reel
 
-A reel for Paw Prints’ appearance at BarkFest.
+Two days at BarkFest 2026, where the Paw Prints Calm K9 Corner helped dogs take a breather on a big, busy day. A thank-you to everyone who stopped by the booth and to the BarkFest crew.
 
 == Vet Tech Appreciation Reel
 client:  Paw Prints Mobile Veterinary Ultrasound
@@ -315,7 +315,7 @@ video:   pawprints-reel-vettech.mp4 | portfolio-video-pawprints-vettech.jpg
 thumb:   portfolio-video-pawprints-vettech-thumb.jpg
 alt:     Still from the vet tech appreciation reel
 
-A reel celebrating vet techs and the work they do.
+A thank-you for RVT Month to the registered veterinary technicians Paw Prints works alongside: preparing and positioning patients, helping with sedation and monitoring, and keeping busy treatment rooms running. It also recognizes the two RVTs on the Paw Prints team.
 
 == Sobr Market Launch
 client:  Adulting Done Bright by Parenity
@@ -501,6 +501,8 @@ status:  draft
 image:   portfolio-web-perspective.jpg
 alt:     Perspective Financial homepage
 
+A custom-built site for a Winnipeg financial firm, redesigned so every advisor’s licensing is presented clearly and accurately.
+
 == Perspective Financial Advisor Sites
 client:  Perspective Financial
 types:   websites
@@ -508,6 +510,8 @@ case:    perspective-financial
 status:  draft
 image:   portfolio-web-perspective-advisors.jpg
 alt:     Three advisor websites, each listing the provinces that advisor is licensed in
+
+A personal site for each of three advisors, with their own provinces, titles and contact details.
 
 # Needs: team name (client:), logo file, jersey or apparel mockup, description.
 == Hockey Team Logo
