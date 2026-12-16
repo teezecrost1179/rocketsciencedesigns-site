@@ -484,6 +484,14 @@ status:  draft
 image:   portfolio-web-perspective.jpg
 alt:     Perspective Financial homepage
 
+== Perspective Financial Advisor Sites
+client:  Perspective Financial
+types:   websites
+case:    perspective-financial
+status:  draft
+image:   portfolio-web-perspective-advisors.jpg
+alt:     Three advisor websites, each listing the provinces that advisor is licensed in
+
 # Needs: team name (client:), logo file, jersey or apparel mockup, description.
 == Hockey Team Logo
 types:   branding

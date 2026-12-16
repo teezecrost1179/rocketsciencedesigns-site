@@ -35,6 +35,8 @@ meta description:
 // ROB: one sentence on the domain work. Context from Rob: regulations for financial advisors limit which job titles/descriptions may appear under which domains and site titles, so each advisor got several custom domains, each speaking to them in a province-specific context. Keep it general; needs client/compliance-approved wording.
 // PROPOSED (needs client OK): "Built a separate personal site for each advisor, so job titles and descriptions follow the licensing rules of the provinces where that advisor is registered, while the main firm site stays focused on Manitoba."
 
+@piece Perspective Financial Advisor Sites
+
 ## Results
 
 // ROB
