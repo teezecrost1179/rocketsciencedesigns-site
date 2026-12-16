@@ -16,7 +16,7 @@ Full-size images: about 1600 px on the long side, JPG. Any aspect ratio works fo
 | `portfolio-print-pawprints-giveaways.jpg` | Labelled water bottle, collapsible bowl and stickers together | Grid + case study |
 | `pawprints-booth-loop.mp4` + `portfolio-video-pawprints-loop-thumb.jpg` | The booth ultrasound loop, and a still from it (600×400). Upload the mp4 to the server like your other videos; mp4 files aren't in git | Grid + case study |
 | `pawprints-reel-gertie.mp4` + `portfolio-video-pawprints-gertie.jpg` | The reel (Gertie: Adopt an Older Pet), and a full-frame still from it. The grid thumbnail is made for you; upload the mp4 to the server too | Grid + case study |
-| `pawprints-reel-zeus-landscape.mp4` + `portfolio-video-pawprints-zeus-landscape.jpg` | Done Dec 16: the landscape cut for the site, plus its still. (A vertical `pawprints-reel-zeus.mp4` exists on the server but the site does not use it.) | Grid + case study |
+| `pawprints-reel-zeus.mp4` + `portfolio-video-pawprints-zeus.jpg` and `pawprints-reel-zeus-landscape.mp4` + `portfolio-video-pawprints-zeus-landscape.jpg` | Done Dec 16: vertical reel (the Instagram version) shown first, landscape cut second. Upload both mp4s to the server | Grid + case study |
 | `pawprints-reel-barkfest.mp4` + `portfolio-video-pawprints-barkfest.jpg` | The reel (Paw Prints BarkFest Reel), and a full-frame still from it. The grid thumbnail is made for you; upload the mp4 to the server too | Grid + case study |
 | `pawprints-reel-vettech.mp4` + `portfolio-video-pawprints-vettech.jpg` | The reel (Vet Tech Appreciation Reel), and a full-frame still from it. The grid thumbnail is made for you; upload the mp4 to the server too | Grid + case study |
 
