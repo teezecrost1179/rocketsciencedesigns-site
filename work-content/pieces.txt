@@ -276,8 +276,8 @@ For Adopt an Older Pet Month: the story of Gertie, a dog Paw Prints’ owner res
 client:  Paw Prints Mobile Veterinary Ultrasound
 types:   marketing
 case:    paw-prints
-video:   pawprints-reel-zeus.mp4 | portfolio-video-pawprints-zeus.jpg
-thumb:   portfolio-video-pawprints-zeus-thumb.jpg
+video:   pawprints-reel-zeus-landscape.mp4 | portfolio-video-pawprints-zeus-landscape.jpg
+thumb:   portfolio-video-pawprints-zeus-landscape-thumb.jpg
 alt:     Zeus, a bearded dragon, during a cardiac ultrasound
 
 A walk through a cardiac scan of Zeus, a bearded dragon, and the reasoning it takes to match an unfamiliar ultrasound image to the way textbooks illustrate it.
