@@ -34,7 +34,7 @@ $jsonLd = [
   'url'      => $site . $cs['url'],
   'creator'  => ['@type' => 'Person', 'name' => 'Rob Bond', 'worksFor' => ['@type' => 'Organization', 'name' => 'Rocket Science Designs']],
 ];
-$extraHead = '<link rel="stylesheet" href="/assets/work.css?v=2">'
+$extraHead = '<link rel="stylesheet" href="/assets/work.css?v=3">'
            . '<script type="application/ld+json">' . json_encode($jsonLd, JSON_HEX_TAG | JSON_UNESCAPED_SLASHES) . '</script>';
 
 /** One <figure> per picture or video. Back-to-back galleries are merged into one grid below. */

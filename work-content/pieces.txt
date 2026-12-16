@@ -497,7 +497,6 @@ thumb:   portfolio-social-stew-gilmore-thumb.jpg
 client:  Perspective Financial
 types:   websites
 case:    perspective-financial
-status:  draft
 image:   portfolio-web-perspective.jpg
 alt:     Perspective Financial homepage
 
@@ -507,28 +506,28 @@ A custom-built site for a Winnipeg financial firm, redesigned so every advisorâ€
 client:  Perspective Financial
 types:   websites
 case:    perspective-financial
-status:  draft
 image:   portfolio-web-perspective-advisors.jpg
 alt:     Three advisor websites, each listing the provinces that advisor is licensed in
 
 A personal site for each of three advisors, with their own provinces, titles and contact details.
 
-# Needs: team name (client:), logo file, jersey or apparel mockup, description.
 == Hockey Team Logo
+client:  Winnipeg Whiteout
 types:   branding
-status:  draft
-image:   portfolio-graphics-hockeylogo-mockup.jpg | Logo on a hockey jersey
-image:   portfolio-graphics-hockeylogo.jpg | Hockey team logo
-thumb:   portfolio-graphics-hockeylogo-thumb.jpg
-alt:     Hockey team logo on a jersey
+image:   winnipeg-whiteout-10in.jpg | The final crest
+image:   winnipeg-whiteout-jerseys-options.jpg | Six directions presented before the crest was chosen
+thumb:   winnipeg-whiteout-10in-thumb.jpg
+alt:     Winnipeg Whiteout hockey team crest, a W over a compass star in teal and pink
 
-# Needs: family OK to show these. The two designs carry no names or dates, so no blurring is needed.
+A team crest for the Winnipeg Whiteout: a bold W over a compass star, ringed in teal and pink. I presented six directions before the final crest was chosen.
+
 == Memorial Design
 client:  Private client
 types:   branding
-status:  draft
 image:   portfolio-graphics-memorial.jpg | Two memorial designs, side by side
 image:   headstone-hockey-wheat.jpg | Wheat and a hockey stick
 image:   headstone-rn-lillies.jpg | Lilies above a nursing emblem
 thumb:   portfolio-graphics-memorial-thumb.jpg
 alt:     Custom memorial headstone designs
+
+Two custom headstone graphics: wheat and a hockey stick for one, lilies and a nursing emblem for the other.

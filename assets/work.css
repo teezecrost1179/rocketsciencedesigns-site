@@ -205,7 +205,7 @@ body:has(.work-dialog[open]) { overflow: hidden; }
 @media (max-width: 760px) {
     .work-intro { padding-block: 48px 40px; }
     .work-cases { grid-template-columns: minmax(0, 1fr); }
-    .work-filters { flex-wrap: nowrap; overflow-x: auto; margin-inline: -24px; padding: 6px 24px 10px; }
+    .work-filters { flex-wrap: nowrap; overflow-x: auto; margin-inline: calc(50% - 50vw); padding: 6px calc(50vw - 50%) 10px; }
     .work-dialog__inner { padding: 0 16px 20px; }
 }
 

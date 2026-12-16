@@ -1,10 +1,10 @@
 // =====================================================================
 //  CASE STUDY: Perspective Financial  ->  /perspective-financial-case-study-winnipeg
-//  DRAFT: copy below came from Rob's planning notes. Set status to "live" once the client has OK'd it.
+//  Copy came from Rob’s planning notes; client OK received Dec 16.
 //  Rules: never "nationwide" or "across Canada"; never "financial planning" in headings.
 //  Advisor domain names are left out of the text on purpose; the screenshots show them.
 // =====================================================================
-status:      draft
+status:      live
 order:       2
 client:      Perspective Financial
 short:       Perspective Financial
@@ -41,6 +41,3 @@ I restructured everything around that licensing question. The main site is scope
 
 I moved the firm's domain, DNS and Microsoft 365 email to new hosting without interrupting mail.
 
-## Results
-
-// ROB: any numbers or a client quote? Otherwise leave this out.

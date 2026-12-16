@@ -24,7 +24,7 @@ Later, once those pieces are unblocked:
 
 | Filename | Needed for |
 | --- | --- |
-| `portfolio-graphics-hockeylogo.jpg`, `portfolio-graphics-hockeylogo-mockup.jpg` (logo on a jersey or apparel) | Hockey logo |
+| Hockey logo | Done Dec 16 as `winnipeg-whiteout-10in.jpg` and `winnipeg-whiteout-jerseys-options.jpg`. The jersey mockup (`winnipeg-whiteout-mockup.jpg`) is not used: it has a checkerboard background baked in and does not match the final jersey. Re-export on white or transparent if you want it added |
 | `portfolio-graphics-memorial.jpg` | Done Dec 16 (composite of the two headstone graphics). Memorial Design stays a draft until the family says OK |
 | `portfolio-web-perspective.jpg`, `portfolio-web-perspective-advisors.jpg`, `case-perspective-hero.jpg` | Perspective Financial. Done Dec 16, composed from live screenshots; still needs client approval before the case study goes live |
 | `portfolio-auto-pawprints-autofill.jpg` | Live on the site now (placeholder until supplied). Staff dashboard only, ideally filled with made-up test data rather than blurred real records. No diagnostic portal screens, no address bar |
