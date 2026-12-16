@@ -26,7 +26,7 @@ Kicker: `MY WORK`
 2. Design, development and marketing from one Winnipeg studio, so nothing gets lost between vendors.
 3. Start with a case study to see a whole project, or filter the work to find the kind you need.
 
-**Use until Rob picks:** H1 #1 with line #1. It explains depth versus range, which is the point of the two bands below.
+**Chosen by Rob Dec 16:** headline "From Small Digital Tasks to Broad Limitless Projects", with the supporting line "Some clients hire me for a logo. Others hand me the website, the emails and the trade-show booth. Start with a case study to see a whole project, or filter the work to find the kind you need."
 
 ## Featured case studies (band 2)
 

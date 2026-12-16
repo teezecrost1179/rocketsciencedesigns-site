@@ -9,11 +9,8 @@ short:       Adulting Done Bright
 what:        A natural energy drink mix for busy, tired adults.
 result:      My own drink brand, built end to end: logo, Shopify store, emails, video and social.
 tags:        Branding, Shopify, Email, Video & social, Photography
-// CONFIRM: years the brand was active, e.g. 2022 to 2025. Left blank, so the snapshot hides it.
-year:
-// CONFIRM: parenity.com and adultingdonebright.com timed out from here on 14 Dec.
-// If the store is closed, leave live: empty and the snapshot shows "Store no longer live".
-live:
+year:        2024 to 2026
+live:        Store closed November 2026
 hero:        portfolio-web-adbhome.jpg
 meta title:  Adulting Done Bright Case Study: Brand, Shopify & Content | Rocket Science Designs
 meta description: Logo, Shopify store, landing page, email series, video and social for Adulting Done Bright, my own energy drink mix brand, built end to end.
@@ -72,4 +69,4 @@ Product photography for the store, ads and print, from the hero jar shots to the
 
 ## Results
 
-One person carried the brand from logo to retail shelf, so every touchpoint, from the jar to the inbox, looks like it came from the same place. Because it did.
+The store closed in November 2026: in a saturated market, a one-person brand couldn’t outspend much larger companies. What remains is a complete brand build. One person carried the brand from logo to retail shelf, so every touchpoint, from the jar to the inbox, looks like it came from the same place. Because it did.

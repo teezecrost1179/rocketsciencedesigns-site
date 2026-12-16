@@ -54,8 +54,8 @@ echo work_warnings_html();
 <section class="section work-intro">
     <div class="max-width">
         <div class="section-kicker">MY WORK</div>
-        <h1 class="section-title">Whole projects, and the pieces that make them.</h1>
-        <p class="work-lede">Some clients hire me for a logo. Others hand me the website, the emails and the trade-show booth. Here's both.</p>
+        <h1 class="section-title">From Small Digital Tasks to Broad Limitless Projects</h1>
+        <p class="work-lede">Some clients hire me for a logo. Others hand me the website, the emails and the trade-show booth. Start with a case study to see a whole project, or filter the work to find the kind you need.</p>
     </div>
 </section>
 

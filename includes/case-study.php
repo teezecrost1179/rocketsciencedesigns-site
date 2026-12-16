@@ -100,8 +100,13 @@ echo work_warnings_html();
             <?php endif; ?>
             <?php if ($cs['live'] !== ''): ?>
             <div>
+                <?php if (preg_match('#^https?://#', $cs['live'])): ?>
                 <dt>Live site</dt>
                 <dd><a href="<?= work_e($cs['live']) ?>" target="_blank" rel="noopener"><?= work_e(preg_replace('#^https?://(www\.)?|/$#', '', $cs['live'])) ?></a></dd>
+                <?php else: ?>
+                <dt>Status</dt>
+                <dd><?= work_e($cs['live']) ?></dd>
+                <?php endif; ?>
             </div>
             <?php endif; ?>
         </dl>
