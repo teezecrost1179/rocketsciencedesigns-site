@@ -263,7 +263,7 @@ function work_case_study_body(string $md, callable $renderMedia): string {
       $html .= "<h$lvl id=\"" . work_slugify($m[2]) . "\">" . $inline($m[2]) . "</h$lvl>\n"; continue;
     }
     if (preg_match('/^@piece\s+(.+)$/', $t, $m)) {
-      $flush(); $p = work_find_piece($m[1]);
+      $flush(); $p = work_find_piece($m[1], function_exists("work_is_local") && work_is_local());
       if ($p) $html .= $renderMedia($p['media'], $p);
       continue;
     }
