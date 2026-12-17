@@ -319,6 +319,7 @@ html:has(dialog[open]) { overflow: hidden; scrollbar-gutter: stable; }
     background: rgba(8, 6, 15, .96);
     color: #fff;
     overscroll-behavior: contain;
+    touch-action: none;   /* pinches zoom the picture (lightbox.js), not the whole page */
 }
 .lightbox[open] { display: flex; flex-direction: column; }
 .lightbox::backdrop { background: rgba(0, 0, 0, .6); }
@@ -341,19 +342,31 @@ html:has(dialog[open]) { overflow: hidden; scrollbar-gutter: stable; }
 .lightbox__zoom[hidden] + .lightbox__close { margin-left: auto; }
 .lightbox__count { font: 600 14px "Manrope", system-ui, sans-serif; }
 .lightbox__stage {
+    position: relative;
     display: flex;
     flex: 1;
     min-height: 0;
-    overflow: auto;
+    overflow: hidden;
     padding: 0 16px;
-    touch-action: pan-y pinch-zoom;   /* sideways swipes reach the script; pinch is never blocked */
-    overscroll-behavior: contain;
+    touch-action: none;
 }
-.lightbox__stage > img, .lightbox__stage > .rsd-video { margin: auto; } /* auto margins centre without clipping when zoomed */
-.lightbox__stage > img { display: block; max-width: 100%; max-height: 100%; object-fit: contain; cursor: zoom-in; user-select: none; }
-.lightbox__stage.is-zoomed { padding: 0; touch-action: auto; }
-.lightbox__stage.is-zoomed > img { max-width: none; max-height: none; height: auto; cursor: zoom-out; }
+.lightbox__stage > img, .lightbox__stage > .rsd-video { margin: auto; }
+.lightbox__stage > img {
+    display: block;
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    transform-origin: 50% 50%;
+    cursor: zoom-in;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+}
+.lightbox__stage > img.is-animating { transition: transform .22s ease; }
+.lightbox__stage.is-zoomed > img { cursor: grab; }
 .lightbox__stage.is-dragging > img { cursor: grabbing; }
+.lightbox__stage .rsd-video video { touch-action: manipulation; }
+@media (prefers-reduced-motion: reduce) { .lightbox__stage > img.is-animating { transition: none; } }
 .lightbox__stage .rsd-video, .lightbox__stage video { max-height: 100%; }
 .lightbox__stage .rsd-video { height: 100%; display: flex; align-items: center; }
 .lightbox__stage video { max-width: 100%; background: #000; }

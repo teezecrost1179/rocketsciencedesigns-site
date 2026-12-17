@@ -34,7 +34,7 @@ $jsonLd = [
   'url'      => $site . $cs['url'],
   'creator'  => ['@type' => 'Person', 'name' => 'Rob Bond', 'worksFor' => ['@type' => 'Organization', 'name' => 'Rocket Science Designs']],
 ];
-$extraHead = '<link rel="stylesheet" href="/assets/work.css?v=4">'
+$extraHead = '<link rel="stylesheet" href="/assets/work.css?v=5">'
            . '<script type="application/ld+json">' . json_encode($jsonLd, JSON_HEX_TAG | JSON_UNESCAPED_SLASHES) . '</script>';
 
 /** One <figure> per picture or video. Back-to-back galleries are merged into one grid below. */
@@ -133,5 +133,5 @@ echo work_warnings_html();
 
 </main>
 
-<script src="/assets/lightbox.js?v=1" defer></script>
+<script src="/assets/lightbox.js?v=2" defer></script>
 <?php include WORK_ROOT . '/footer.php'; ?>

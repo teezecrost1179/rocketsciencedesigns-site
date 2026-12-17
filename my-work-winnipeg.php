@@ -4,7 +4,7 @@ require_once __DIR__ . '/includes/work-render.php';
 
 $pageTitle       = 'Work & Case Studies | Rocket Science Designs, Winnipeg';
 $metaDescription = 'Case studies and selected work from Rocket Science Designs: websites, Shopify builds, branding, email, video, print and events for Winnipeg and Manitoba businesses.';
-$extraHead       = '<link rel="stylesheet" href="/assets/work.css?v=4">';
+$extraHead       = '<link rel="stylesheet" href="/assets/work.css?v=5">';
 
 // Only offer filters that have at least one live piece.
 $usedTypes = [];
@@ -148,7 +148,7 @@ echo work_warnings_html();
 </dialog>
 
 <script type="application/json" id="work-data"><?= json_encode($detail, JSON_HEX_TAG | JSON_HEX_AMP | JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_INVALID_UTF8_SUBSTITUTE) ?></script>
-<script src="/assets/lightbox.js?v=1" defer></script>
+<script src="/assets/lightbox.js?v=2" defer></script>
 <script src="/assets/work.js?v=3" defer></script>
 
 <?php include __DIR__ . '/footer.php'; ?>
