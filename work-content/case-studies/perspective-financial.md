@@ -11,8 +11,7 @@ short:       Perspective Financial
 what:        A website rebuild and multi-domain structure for a Winnipeg insurance and financial services firm.
 result:      A rewritten, custom-built site, a Manitoba-focused main site with a separate site for each advisor, and a hosting and email move with no interrupted mail.
 tags:        Website, Domains, Hosting & email
-// CONFIRM: year of the work
-year:
+year:       2026
 live:        https://perspectivefinancial.ca
 hero:        case-perspective-hero.jpg
 meta title:  Perspective Financial Case Study | Rocket Science Designs
