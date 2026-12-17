@@ -134,6 +134,7 @@ function work_parse_pieces(string $file, array &$warn): array {
       'alt'        => $alt,
       'media'      => $media,
       'desc'       => trim(implode("\n", $f['desc'])),
+      'date'       => trim($f['date'] ?? ''),
     ];
   }
   return $items;
@@ -175,6 +176,11 @@ function work_parse_case_study(string $file): array {
 /* ---------------------------------------------------------------- */
 $workItemsAll = work_parse_pieces(WORK_CONTENT . '/pieces.txt', $workWarnings);
 
+// Newest first by date: (YYYY-MM or YYYY). A year-only date sorts after that year's months;
+// undated pieces go last. Equal dates keep their order in pieces.txt (usort is stable).
+$workDateKey = fn(array $i) => preg_match('/^(\d{4})(?:-(\d{2}))?$/', $i['date'], $m) ? $m[1] . '-' . ($m[2] ?? '00') : '';
+usort($workItemsAll, fn($a, $b) => strcmp($workDateKey($b), $workDateKey($a)));
+
 $caseStudiesAll = [];
 foreach (glob(WORK_CONTENT . '/case-studies/*.md') ?: [] as $f) {
   $cs = work_parse_case_study($f);
@@ -190,6 +196,8 @@ foreach ($workItemsAll as $i) {
   $seen[$i['slug']] = $i['title'];
   if ($i['status'] !== 'live') continue;
   if (!$i['types']) $workWarnings[] = "$where: no types: line.";
+  if ($i['date'] === '') $workWarnings[] = "$where: no date: line, so it shows last.";
+  elseif ($workDateKey($i) === '') $workWarnings[] = "$where: date \"{$i['date']}\" should look like 2026-09 or 2026.";
   foreach ($i['types'] as $t) if (!isset($workTypes[$t])) $workWarnings[] = "$where: unknown type \"$t\".";
   if (!$i['media']) $workWarnings[] = "$where: no image: or video: line.";
   if ($i['case_study'] && !isset($caseStudiesAll[$i['case_study']])) $workWarnings[] = "$where: unknown case \"{$i['case_study']}\".";

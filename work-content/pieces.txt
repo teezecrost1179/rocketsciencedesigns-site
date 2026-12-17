@@ -16,6 +16,8 @@
 #    case:    the case study it belongs to (adds "Part of the ... project →"):
 #               paw-prints, adulting-done-bright, perspective-financial, fxr
 #    status:  write "draft" to hide a piece without deleting it
+#    date:    when it was made, as 2026-09 (or just 2026). The grid shows
+#             newest first; same-date pieces keep their order in this file.
 #    image:   file in /portfolio. Add more image: lines for more pictures.
 #             Optional per-picture caption/alt:  image: file.jpg | what it shows
 #    video:   file in /portfolio (.mp4). Needs a thumb: line.
@@ -68,6 +70,7 @@ Staff manage bookings in a private dashboard, and an automated tool types each o
 == BarkFest Calm K9 Corner
 client:  Paw Prints Mobile Veterinary Ultrasound
 types:   print
+date:    2026-09
 case:    paw-prints
 image:   portfolio-pawprints-barkfest-booth.jpg
 alt:     Paw Prints booth at BarkFest with black draping, branded table runners and signage
@@ -77,6 +80,7 @@ A trade-show booth with a quiet corner for dogs overwhelmed by a two-day festiva
 == FXR Shopify Migration
 client:  FXR
 types:   websites
+date:    2020
 image:   portfolio-web-fxrhome.jpg
 alt:     FXR homepage on Shopify showing performance outerwear
 
@@ -94,6 +98,7 @@ The full direct-to-consumer Shopify store, from the theme to the product page, b
 == Adulting Done Bright Hero Video
 client:  Adulting Done Bright by Parenity
 types:   video, marketing
+date:    2025-09
 case:    adulting-done-bright
 video:   Adb-Hero-Video-With-End-Text.mp4
 thumb:   portfolio-ad-hero-site-video-thumb.jpg
@@ -122,6 +127,7 @@ The primary logo: clean and energetic, and built to work on a phone screen as we
 == MPG Sport Shopify Migration
 client:  MPG Sport (Mondetta)
 types:   websites
+date:    2018
 image:   portfolio-web-mpghome.jpg
 alt:     MPG Sport homepage showing activewear
 
@@ -130,6 +136,7 @@ We moved MPG Sport from SuiteCommerce Advanced to Shopify, and the store has nev
 == BARKS + BONES Magazine Ad
 client:  Paw Prints Mobile Veterinary Ultrasound
 types:   print, marketing
+date:    2026-09
 case:    paw-prints
 image:   portfolio-print-pawprints-magazine-ad.jpg
 alt:     Paw Prints print ad in BARKS + BONES magazine
@@ -147,6 +154,7 @@ A single-page site for <a href="https://rocketreception.ca" target="_blank" rel=
 == FXR Goggles Email
 client:  FXR
 types:   marketing
+date:    2020
 image:   portfolio-email-fxrgoggles.jpg
 alt:     FXR promotional email featuring snowmobile goggles
 
@@ -165,6 +173,7 @@ The original 2016 mark, above, and the 2026 refresh. The rocket stayed, but it l
 == MPG Sport Holiday Email
 client:  MPG Sport (Mondetta)
 types:   marketing
+date:    2018
 image:   portfolio-email-mpgxmas.jpg
 alt:     MPG Sport holiday email with falling snow animation
 
@@ -182,6 +191,7 @@ Part of the GET BRIGHT email series, which covers natural ways to start the day 
 == BarkFest Booth Signage
 client:  Paw Prints Mobile Veterinary Ultrasound
 types:   print
+date:    2026-09
 case:    paw-prints
 image:   portfolio-print-pawprints-signage.jpg | The floor-standing A-frame sign and two service signs
 image:   portfolio-print-pawprints-signage-sandwich-board.jpg | Corrugated floor-standing A-frame sign, 22" W x 35.5" H: the Calm K9 Corner
@@ -230,6 +240,7 @@ Packaging concept art, with the product’s features and benefits laid out aroun
 == Peach Mango Ad
 client:  Adulting Done Bright by Parenity
 types:   video, marketing
+date:    2025-06
 case:    adulting-done-bright
 video:   portfolio-ad-peachhover.mp4
 thumb:   portfolio-ad-peachhover-thumb.jpg
@@ -240,6 +251,7 @@ A playful animated ad for the Peach Mango flavour.
 == Product Benefits Ad
 client:  Adulting Done Bright by Parenity
 types:   video, marketing
+date:    2025-10
 case:    adulting-done-bright
 video:   broll-benefits-square.mp4
 thumb:   portfolio-ad-brollbenefits-thumb.jpg
@@ -250,6 +262,7 @@ A square social ad that pairs product footage with the benefits, one at a time.
 == Booth Ultrasound Video Loop
 client:  Paw Prints Mobile Veterinary Ultrasound
 types:   video, print
+date:    2026-09
 case:    paw-prints
 video:   pawprints-booth-loop.mp4 | portfolio-video-pawprints-loop.jpg
 thumb:   portfolio-video-pawprints-loop-thumb.jpg
@@ -260,6 +273,7 @@ A silent, captioned loop for the booth screen, short enough that people walking 
 == Branded Water, Bowls & Stickers
 client:  Paw Prints Mobile Veterinary Ultrasound
 types:   print
+date:    2026-09
 case:    paw-prints
 image:   portfolio-pawprints-barkfest-water-bottle.jpg | Branded water bottle
 image:   portfolio-print-pawprints-giveaways-bowls.jpg | Collapsible dog bowls with the logo
@@ -283,6 +297,7 @@ Business cards printed with a soft velvet finish and cut with rounded corners. T
 == Gertie: Adopt an Older Pet
 client:  Paw Prints Mobile Veterinary Ultrasound
 types:   video
+date:    2026-11
 case:    paw-prints
 video:   pawprints-reel-gertie.mp4 | portfolio-video-pawprints-gertie.jpg
 thumb:   portfolio-video-pawprints-gertie-thumb.jpg
@@ -293,6 +308,7 @@ For Adopt an Older Pet Month: the story of Gertie, a dog Paw Prints’ owner res
 == Zeus the Bearded Dragon’s Cardiac Scan
 client:  Paw Prints Mobile Veterinary Ultrasound
 types:   video
+date:    2026-10
 case:    paw-prints
 video:   pawprints-reel-zeus.mp4 | portfolio-video-pawprints-zeus.jpg
 video:   pawprints-reel-zeus-landscape.mp4 | portfolio-video-pawprints-zeus-landscape.jpg
@@ -304,6 +320,7 @@ A walk through a cardiac scan of Zeus, a bearded dragon, and the reasoning it ta
 == Paw Prints BarkFest Reel
 client:  Paw Prints Mobile Veterinary Ultrasound
 types:   video
+date:    2026-09
 case:    paw-prints
 video:   pawprints-reel-barkfest.mp4 | portfolio-video-pawprints-barkfest.jpg
 thumb:   portfolio-video-pawprints-barkfest-thumb.jpg
@@ -314,6 +331,7 @@ Two days at BarkFest 2026, where the Paw Prints Calm K9 Corner helped dogs take 
 == Vet Tech Appreciation Reel
 client:  Paw Prints Mobile Veterinary Ultrasound
 types:   video
+date:    2026-10
 case:    paw-prints
 video:   pawprints-reel-vettech.mp4 | portfolio-video-pawprints-vettech.jpg
 thumb:   portfolio-video-pawprints-vettech-thumb.jpg
@@ -324,6 +342,7 @@ A thank-you for RVT Month to the registered veterinary technicians Paw Prints wo
 == Sobr Market Launch
 client:  Adulting Done Bright by Parenity
 types:   video
+date:    2025-07
 case:    adulting-done-bright
 video:   sobr-market-trip.mp4
 thumb:   portfolio-social-sobr-market-thumb.jpg
@@ -334,6 +353,7 @@ A short social video announcing Adulting Done Bright’s arrival in Sobr Market 
 == New Labels Teaser
 client:  Adulting Done Bright by Parenity
 types:   video
+date:    2025-03
 case:    adulting-done-bright
 video:   portfolio-social-newlabels.mp4
 thumb:   portfolio-social-newlabels-thumb.jpg
@@ -344,6 +364,7 @@ A teaser video for the brand’s label refresh.
 == Rouge & Browning Collab
 client:  Adulting Done Bright by Parenity
 types:   video
+date:    2025-10
 case:    adulting-done-bright
 video:   rouge-browning-re-export.mp4
 thumb:   portfolio-social-rouge-browning-thumb.jpg
@@ -354,6 +375,7 @@ A collaboration post celebrating the opening of Rouge & Browning, with Adulting 
 == Zero Sugar on My Tongue
 client:  Adulting Done Bright by Parenity
 types:   video
+date:    2025-10
 case:    adulting-done-bright
 video:   sugar-on-my-tongue.mp4
 thumb:   portfolio-social-stew-sugar-on-my-tongue-thumb.jpg
@@ -364,6 +386,7 @@ An organic social post built on trending audio, with a little AI-generated video
 == Gilmore Girls Social Trend Video
 client:  Adulting Done Bright by Parenity
 types:   video
+date:    2025-10
 case:    adulting-done-bright
 video:   social-gilmore-girls.mp4
 thumb:   portfolio-social-stew-gilmore-thumb.jpg
@@ -374,6 +397,7 @@ A vertical social video for Adulting Done Bright that rides a Gilmore Girls tren
 == Potato Bacon Soup, Done Right
 client:  Adulting Done Bright by Parenity
 types:   video
+date:    2025-10
 case:    adulting-done-bright
 video:   potato-bacon-soup.mp4
 thumb:   portfolio-social-potato-bacon-soup-thumb.jpg
@@ -384,6 +408,7 @@ Leftover soup-making footage, recut with a product twist at the end. Edited in D
 == Slow Down
 client:  Adulting Done Bright by Parenity
 types:   video
+date:    2025-08
 case:    adulting-done-bright
 video:   life-too-much-this-3.mp4
 thumb:   portfolio-social-slowdown-thumb.jpg
@@ -421,6 +446,7 @@ A crisp shot for an impulse-buy add-on in the Adulting Done Bright store, becaus
 == Ultimate Sisters: Mystery Light
 client:  Personal project
 types:   video
+date:    2025-10
 video:   Ultimate Sisters - Mystery Light.mp4
 thumb:   portfolio-ad-ultimate-sisters.jpg
 alt:     Still from a short family-made mystery film
@@ -430,6 +456,7 @@ A short film I made with my daughters. We wrote it at home and shot it across th
 == Do All the Things Ad
 client:  Adulting Done Bright by Parenity
 types:   video, marketing
+date:    2025-05
 case:    adulting-done-bright
 video:   portfolio-ad-doallthethings.mp4
 thumb:   portfolio-ad-doallthethings-thumb.jpg
@@ -440,6 +467,7 @@ A quick-cut video ad for parents trying to do everything at once.
 == Love Coffee Ad
 client:  Adulting Done Bright by Parenity
 types:   video, marketing
+date:    2025-01
 case:    adulting-done-bright
 video:   portfolio-ad-lovecoffee.mp4
 thumb:   portfolio-ad-lovecoffee-thumb.jpg
@@ -450,6 +478,7 @@ A/B-test creative aimed at coffee lovers.
 == Power Oat Balls
 client:  Adulting Done Bright by Parenity
 types:   video
+date:    2025-08
 case:    adulting-done-bright
 video:   power oat balls.mp4
 thumb:   portfolio-social-oatballs-thumb.jpg
@@ -460,6 +489,7 @@ A recipe video for a healthy snack, made for organic reach.
 == Embrace the Process
 client:  Adulting Done Bright by Parenity
 types:   video
+date:    2025-04
 case:    adulting-done-bright
 video:   portfolio-social-embraceprocess.mp4
 thumb:   portfolio-social-embraceprocess-thumb.jpg
@@ -470,6 +500,7 @@ A short motivational video told through sticky notes.
 == MPG Sport Leggings Sale Email
 client:  MPG Sport (Mondetta)
 types:   marketing
+date:    2018
 image:   portfolio-email-mpgleggings.jpg
 alt:     MPG Sport sale email featuring leggings
 
