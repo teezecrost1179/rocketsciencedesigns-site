@@ -184,10 +184,10 @@ client:  Paw Prints Mobile Veterinary Ultrasound
 types:   print
 case:    paw-prints
 image:   portfolio-print-pawprints-signage.jpg | The floor-standing A-frame sign and two service signs
-image:   portfolio-print-pawprints-signage-sandwich-board.jpg | Floor-standing A-frame sign, [SIZE] : the Calm K9 Corner
+image:   portfolio-print-pawprints-signage-sandwich-board.jpg | Corrugated floor-standing A-frame sign, 22" W x 35.5" H: the Calm K9 Corner
 image:   portfolio-print-pawprints-signage-holter.jpg | Holter monitoring sign
 image:   portfolio-print-pawprints-signage-msk.jpg | Musculoskeletal ultrasound sign
-image:   portfolio-print-pawprints-signage-table-runner.jpg | Table runner, [SIZE]
+image:   portfolio-print-pawprints-signage-table-runner.jpg | Table runner, 84" x 30"
 alt:     Paw Prints A-frame sign, wooden service signs and branded table runner
 
 A floor-standing A-frame sign to invite people in from the aisle, wooden signs announcing Holter monitoring and the coming MSK ultrasound service, and printed table runners. Each sign carries a QR code that leads to the website.

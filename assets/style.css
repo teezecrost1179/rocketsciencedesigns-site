@@ -78,8 +78,9 @@
             inset: 0;
             background: linear-gradient(270deg,
                     rgba(0, 0, 0, 1) 0%,
-                    rgba(0, 0, 0, .62) 14%,
-                    rgba(0, 0, 0, 0) 32%);
+                    rgba(0, 0, 0, .58) 13%,
+                    rgba(0, 0, 0, .05) 39%,
+                    rgba(0, 0, 0, 0) 48%);
             z-index: 1;
         }
 
