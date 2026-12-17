@@ -12,7 +12,7 @@
 #  FIELDS (only types and one image/video line are required):
 #    client:  who it was for
 #    types:   one or more, comma-separated:
-#               branding, websites, marketing, print, photography
+#               branding, websites, marketing, video, print, photography, automation
 #    case:    the case study it belongs to (adds "Part of the ... project →"):
 #               paw-prints, adulting-done-bright, perspective-financial, fxr
 #    status:  write "draft" to hide a piece without deleting it
@@ -93,7 +93,7 @@ The full direct-to-consumer Shopify store, from the theme to the product page, b
 
 == Adulting Done Bright Hero Video
 client:  Adulting Done Bright by Parenity
-types:   marketing
+types:   video, marketing
 case:    adulting-done-bright
 video:   Adb-Hero-Video-With-End-Text.mp4
 thumb:   portfolio-ad-hero-site-video-thumb.jpg
@@ -229,7 +229,7 @@ Packaging concept art, with the product’s features and benefits laid out aroun
 
 == Peach Mango Ad
 client:  Adulting Done Bright by Parenity
-types:   marketing
+types:   video, marketing
 case:    adulting-done-bright
 video:   portfolio-ad-peachhover.mp4
 thumb:   portfolio-ad-peachhover-thumb.jpg
@@ -239,7 +239,7 @@ A playful animated ad for the Peach Mango flavour.
 
 == Product Benefits Ad
 client:  Adulting Done Bright by Parenity
-types:   marketing
+types:   video, marketing
 case:    adulting-done-bright
 video:   broll-benefits-square.mp4
 thumb:   portfolio-ad-brollbenefits-thumb.jpg
@@ -249,7 +249,7 @@ A square social ad that pairs product footage with the benefits, one at a time.
 
 == Booth Ultrasound Video Loop
 client:  Paw Prints Mobile Veterinary Ultrasound
-types:   marketing, print
+types:   video, print
 case:    paw-prints
 video:   pawprints-booth-loop.mp4 | portfolio-video-pawprints-loop.jpg
 thumb:   portfolio-video-pawprints-loop-thumb.jpg
@@ -282,7 +282,7 @@ Business cards printed with a soft velvet finish and cut with rounded corners. T
 
 == Gertie: Adopt an Older Pet
 client:  Paw Prints Mobile Veterinary Ultrasound
-types:   marketing
+types:   video
 case:    paw-prints
 video:   pawprints-reel-gertie.mp4 | portfolio-video-pawprints-gertie.jpg
 thumb:   portfolio-video-pawprints-gertie-thumb.jpg
@@ -292,7 +292,7 @@ For Adopt an Older Pet Month: the story of Gertie, a dog Paw Prints’ owner res
 
 == Zeus the Bearded Dragon’s Cardiac Scan
 client:  Paw Prints Mobile Veterinary Ultrasound
-types:   marketing
+types:   video
 case:    paw-prints
 video:   pawprints-reel-zeus.mp4 | portfolio-video-pawprints-zeus.jpg
 video:   pawprints-reel-zeus-landscape.mp4 | portfolio-video-pawprints-zeus-landscape.jpg
@@ -303,7 +303,7 @@ A walk through a cardiac scan of Zeus, a bearded dragon, and the reasoning it ta
 
 == Paw Prints BarkFest Reel
 client:  Paw Prints Mobile Veterinary Ultrasound
-types:   marketing
+types:   video
 case:    paw-prints
 video:   pawprints-reel-barkfest.mp4 | portfolio-video-pawprints-barkfest.jpg
 thumb:   portfolio-video-pawprints-barkfest-thumb.jpg
@@ -313,7 +313,7 @@ Two days at BarkFest 2026, where the Paw Prints Calm K9 Corner helped dogs take 
 
 == Vet Tech Appreciation Reel
 client:  Paw Prints Mobile Veterinary Ultrasound
-types:   marketing
+types:   video
 case:    paw-prints
 video:   pawprints-reel-vettech.mp4 | portfolio-video-pawprints-vettech.jpg
 thumb:   portfolio-video-pawprints-vettech-thumb.jpg
@@ -323,7 +323,7 @@ A thank-you for RVT Month to the registered veterinary technicians Paw Prints wo
 
 == Sobr Market Launch
 client:  Adulting Done Bright by Parenity
-types:   marketing
+types:   video
 case:    adulting-done-bright
 video:   sobr-market-trip.mp4
 thumb:   portfolio-social-sobr-market-thumb.jpg
@@ -333,7 +333,7 @@ A short social video announcing Adulting Done Bright’s arrival in Sobr Market 
 
 == New Labels Teaser
 client:  Adulting Done Bright by Parenity
-types:   marketing
+types:   video
 case:    adulting-done-bright
 video:   portfolio-social-newlabels.mp4
 thumb:   portfolio-social-newlabels-thumb.jpg
@@ -343,7 +343,7 @@ A teaser video for the brand’s label refresh.
 
 == Rouge & Browning Collab
 client:  Adulting Done Bright by Parenity
-types:   marketing
+types:   video
 case:    adulting-done-bright
 video:   rouge-browning-re-export.mp4
 thumb:   portfolio-social-rouge-browning-thumb.jpg
@@ -353,7 +353,7 @@ A collaboration post celebrating the opening of Rouge & Browning, with Adulting 
 
 == Zero Sugar on My Tongue
 client:  Adulting Done Bright by Parenity
-types:   marketing
+types:   video
 case:    adulting-done-bright
 video:   sugar-on-my-tongue.mp4
 thumb:   portfolio-social-stew-sugar-on-my-tongue-thumb.jpg
@@ -363,7 +363,7 @@ An organic social post built on trending audio, with a little AI-generated video
 
 == Gilmore Girls Social Trend Video
 client:  Adulting Done Bright by Parenity
-types:   marketing
+types:   video
 case:    adulting-done-bright
 video:   social-gilmore-girls.mp4
 thumb:   portfolio-social-stew-gilmore-thumb.jpg
@@ -373,7 +373,7 @@ A vertical social video for Adulting Done Bright that rides a Gilmore Girls tren
 
 == Potato Bacon Soup, Done Right
 client:  Adulting Done Bright by Parenity
-types:   marketing
+types:   video
 case:    adulting-done-bright
 video:   potato-bacon-soup.mp4
 thumb:   portfolio-social-potato-bacon-soup-thumb.jpg
@@ -383,7 +383,7 @@ Leftover soup-making footage, recut with a product twist at the end. Edited in D
 
 == Slow Down
 client:  Adulting Done Bright by Parenity
-types:   marketing
+types:   video
 case:    adulting-done-bright
 video:   life-too-much-this-3.mp4
 thumb:   portfolio-social-slowdown-thumb.jpg
@@ -420,7 +420,7 @@ A crisp shot for an impulse-buy add-on in the Adulting Done Bright store, becaus
 
 == Ultimate Sisters: Mystery Light
 client:  Personal project
-types:   marketing
+types:   video
 video:   Ultimate Sisters - Mystery Light.mp4
 thumb:   portfolio-ad-ultimate-sisters.jpg
 alt:     Still from a short family-made mystery film
@@ -429,7 +429,7 @@ A short film I made with my daughters. We wrote it at home and shot it across th
 
 == Do All the Things Ad
 client:  Adulting Done Bright by Parenity
-types:   marketing
+types:   video, marketing
 case:    adulting-done-bright
 video:   portfolio-ad-doallthethings.mp4
 thumb:   portfolio-ad-doallthethings-thumb.jpg
@@ -439,7 +439,7 @@ A quick-cut video ad for parents trying to do everything at once.
 
 == Love Coffee Ad
 client:  Adulting Done Bright by Parenity
-types:   marketing
+types:   video, marketing
 case:    adulting-done-bright
 video:   portfolio-ad-lovecoffee.mp4
 thumb:   portfolio-ad-lovecoffee-thumb.jpg
@@ -449,7 +449,7 @@ A/B-test creative aimed at coffee lovers.
 
 == Power Oat Balls
 client:  Adulting Done Bright by Parenity
-types:   marketing
+types:   video
 case:    adulting-done-bright
 video:   power oat balls.mp4
 thumb:   portfolio-social-oatballs-thumb.jpg
@@ -459,7 +459,7 @@ A recipe video for a healthy snack, made for organic reach.
 
 == Embrace the Process
 client:  Adulting Done Bright by Parenity
-types:   marketing
+types:   video
 case:    adulting-done-bright
 video:   portfolio-social-embraceprocess.mp4
 thumb:   portfolio-social-embraceprocess-thumb.jpg

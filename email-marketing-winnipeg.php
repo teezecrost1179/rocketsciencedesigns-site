@@ -80,7 +80,7 @@ include 'header.php';
                 From there, we’ll build an email marketing setup that earns trust—and results—over time.
             </p>
 
-            <p><a href="/my-work-winnipeg?type=marketing" style="color:var(--accent);font-weight:700">See email and social work &rarr;</a></p>
+            <p><a href="/my-work-winnipeg?type=marketing" style="color:var(--accent);font-weight:700">See email and marketing work &rarr;</a></p>
 
         </div>
     </section>

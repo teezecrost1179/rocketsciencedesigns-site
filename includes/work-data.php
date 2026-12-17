@@ -21,7 +21,8 @@
 $workTypes = [
   'branding'    => ['label' => 'Branding & Logos',   'service_pages' => ['/logo-branding-design-winnipeg']],
   'websites'    => ['label' => 'Websites & Shopify', 'service_pages' => ['/web-design-services-winnipeg', '/shopify-design-winnipeg']],
-  'marketing'   => ['label' => 'Marketing & Social', 'service_pages' => ['/email-marketing-winnipeg', '/video-content-winnipeg']],
+  'marketing'   => ['label' => 'Email & Marketing',  'service_pages' => ['/email-marketing-winnipeg']],
+  'video'       => ['label' => 'Video & Social',     'service_pages' => ['/video-content-winnipeg']],
   'print'       => ['label' => 'Print & Events',     'service_pages' => ['/print-packaging-design-winnipeg']],
   'photography' => ['label' => 'Photography',        'service_pages' => ['/product-photography-winnipeg']],
   'automation'  => ['label' => 'Automation',         'service_pages' => ['/ai-automation-api-integrations-winnipeg']],
