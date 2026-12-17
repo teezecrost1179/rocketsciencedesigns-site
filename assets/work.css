@@ -142,7 +142,9 @@ main.work-page { padding-block: 0; }
 .work-cta p { max-width: 56ch; margin: 16px auto 28px; color: var(--text-muted); }
 
 /* Detail dialog */
-body:has(.work-dialog[open]) { overflow: hidden; }
+/* No page scroll behind any open dialog. Locking <html> (not just <body>) is what holds on iOS Safari;
+   the reserved gutter stops the page jumping sideways when the scrollbar goes. */
+html:has(dialog[open]) { overflow: hidden; scrollbar-gutter: stable; }
 .work-dialog {
     width: min(940px, calc(100vw - 24px));
     max-height: calc(100vh - 32px);
@@ -187,8 +189,11 @@ body:has(.work-dialog[open]) { overflow: hidden; }
 .work-dialog__desc a,
 .work-dialog__case a { color: var(--accent); }
 .work-dialog__media { display: grid; gap: 16px; justify-items: center; }
-.work-dialog__media img { max-width: 100%; height: auto; border-radius: 8px; }
-.work-dialog__media video { max-width: 100%; max-height: 75vh; border-radius: 8px; background: #000; }
+.work-dialog__media figure { margin: 0; text-align: center; }
+.work-dialog__media figcaption { margin-top: 8px; font: 400 14px/1.4 "Manrope", system-ui, sans-serif; color: #555; }
+.work-dialog__zoom { display: block; cursor: zoom-in; }
+.work-dialog__media img { display: block; max-width: 100%; height: auto; border-radius: 8px; }
+.work-dialog__media video { display: block; max-width: 100%; max-height: 75vh; border-radius: 8px; background: #000; }
 .work-dialog__missing {
     display: grid;
     place-items: center;
@@ -258,7 +263,13 @@ body:has(.work-dialog[open]) { overflow: hidden; }
     margin: 24px 0 8px;
 }
 .work-figure { margin: 0; text-align: center; }
-.work-figure picture, .work-figure__zoom { display: block; }
+.work-figure picture { display: block; }
+.work-figure__open { position: relative; display: block; cursor: zoom-in; }
+.work-figure__open--video { display: table; margin-inline: auto; cursor: pointer; }
+.work-figure__open--video .work-figure__img { width: auto; max-width: 100%; object-fit: contain; }
+.work-figure__open .work-card__play { right: 50%; bottom: 50%; transform: translate(50%, 50%); width: 64px; height: 64px; }
+.work-figure__open .work-card__play::after { top: 20px; left: 25px; border-block-width: 12px; border-left-width: 19px; }
+.work-figure__open:hover .work-card__play, .work-figure__open:focus-visible .work-card__play { background: var(--accent); }
 .work-figure__img {
     display: block;
     width: 100%;
@@ -268,6 +279,87 @@ body:has(.work-dialog[open]) { overflow: hidden; }
     object-position: top center;
     border-radius: 10px;
 }
+/* Click-to-play video (assets/lightbox.js): poster and play button until the first click. */
+.rsd-video { position: relative; display: inline-block; max-width: 100%; line-height: 0; }
+.rsd-video video { cursor: pointer; }
+.rsd-video.is-started video { cursor: auto; }
+.rsd-video__play {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 72px;
+    height: 72px;
+    margin: -36px 0 0 -36px;
+    border: 0;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, .72);
+    cursor: pointer;
+}
+.rsd-video__play::after {
+    content: "";
+    position: absolute;
+    top: 22px;
+    left: 28px;
+    border-block: 14px solid transparent;
+    border-left: 22px solid #fff;
+}
+.rsd-video__play:hover, .rsd-video__play:focus-visible { background: var(--accent); }
+.rsd-video.is-started .rsd-video__play { display: none; }
+
+/* Full-screen viewer (assets/lightbox.js) */
+.lightbox {
+    width: 100vw;
+    max-width: none;
+    height: 100vh;
+    height: 100dvh;
+    max-height: none;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: rgba(8, 6, 15, .96);
+    color: #fff;
+    overscroll-behavior: contain;
+}
+.lightbox[open] { display: flex; flex-direction: column; }
+.lightbox::backdrop { background: rgba(0, 0, 0, .6); }
+.lightbox__bar { display: flex; flex: none; align-items: center; gap: 10px; padding: 12px 16px; }
+.lightbox__btn {
+    width: 44px;
+    height: 44px;
+    border: 1px solid rgba(255, 255, 255, .35);
+    border-radius: 50%;
+    background: rgba(0, 0, 0, .4);
+    color: #fff;
+    font-size: 22px;
+    line-height: 1;
+    cursor: pointer;
+}
+.lightbox__btn:hover, .lightbox__btn:focus-visible { background: #fff; color: #000; outline: none; }
+.lightbox__btn[hidden], .lightbox__count[hidden] { display: none; }
+.lightbox__zoom { margin-left: auto; }
+.lightbox__close { font-size: 28px; }
+.lightbox__zoom[hidden] + .lightbox__close { margin-left: auto; }
+.lightbox__count { font: 600 14px "Manrope", system-ui, sans-serif; }
+.lightbox__stage {
+    display: flex;
+    flex: 1;
+    min-height: 0;
+    overflow: auto;
+    padding: 0 16px;
+    touch-action: pan-y pinch-zoom;   /* sideways swipes reach the script; pinch is never blocked */
+    overscroll-behavior: contain;
+}
+.lightbox__stage > img, .lightbox__stage > .rsd-video { margin: auto; } /* auto margins centre without clipping when zoomed */
+.lightbox__stage > img { display: block; max-width: 100%; max-height: 100%; object-fit: contain; cursor: zoom-in; user-select: none; }
+.lightbox__stage.is-zoomed { padding: 0; touch-action: auto; }
+.lightbox__stage.is-zoomed > img { max-width: none; max-height: none; height: auto; cursor: zoom-out; }
+.lightbox__stage.is-dragging > img { cursor: grabbing; }
+.lightbox__stage .rsd-video, .lightbox__stage video { max-height: 100%; }
+.lightbox__stage .rsd-video { height: 100%; display: flex; align-items: center; }
+.lightbox__stage video { max-width: 100%; background: #000; }
+.lightbox__caption { flex: none; margin: 0; padding: 12px 16px 16px; text-align: center; font: 400 15px/1.4 "Manrope", system-ui, sans-serif; color: #e6e6ea; }
+.lightbox__caption[hidden] { display: none; }
+
 .work-figure video { display: block; max-width: 100%; max-height: 560px; margin-inline: auto; border-radius: 10px; background: #000; }
 .work-figure figcaption { margin-top: 8px; font: 400 14px/1.4 "Manrope", system-ui, sans-serif; color: #555; }
 

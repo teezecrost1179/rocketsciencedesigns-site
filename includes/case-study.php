@@ -34,21 +34,24 @@ $jsonLd = [
   'url'      => $site . $cs['url'],
   'creator'  => ['@type' => 'Person', 'name' => 'Rob Bond', 'worksFor' => ['@type' => 'Organization', 'name' => 'Rocket Science Designs']],
 ];
-$extraHead = '<link rel="stylesheet" href="/assets/work.css?v=3">'
+$extraHead = '<link rel="stylesheet" href="/assets/work.css?v=4">'
            . '<script type="application/ld+json">' . json_encode($jsonLd, JSON_HEX_TAG | JSON_UNESCAPED_SLASHES) . '</script>';
 
 /** One <figure> per picture or video. Back-to-back galleries are merged into one grid below. */
 $renderMedia = function (array $media, ?array $piece): string {
   $figures = '';
   foreach ($media as $m) {
-    $caption = $piece['title'] ?? (($m['type'] === 'image') ? $m['alt'] : '');
+    // An image's own caption wins; otherwise the piece's title.
+    $caption = ($m['caption'] ?? '') !== '' ? $m['caption'] : ($piece['title'] ?? (($m['type'] === 'image') ? $m['alt'] : ''));
     if ($m['type'] === 'video') {
       // .mp4 files aren't in git, so the poster is the sign that a video has been supplied.
+      // The page shows the poster; the video itself plays in the viewer (assets/lightbox.js).
       $inner = work_asset_exists($m['poster'])
-        ? '<video controls playsinline preload="none" poster="' . work_e(work_url($m['poster'])) . '" src="' . work_e(work_url($m['src'])) . '"></video>'
+        ? '<a class="work-figure__open work-figure__open--video" href="' . work_e(work_url($m['src'])) . '" data-lightbox="video" data-poster="' . work_e(work_url($m['poster'])) . '" data-caption="' . work_e($caption) . '" aria-label="Play video: ' . work_e($caption) . '">'
+          . work_picture($m['poster'], '', 'work-figure__img work-figure__poster') . '<span class="work-card__play" aria-hidden="true"></span></a>'
         : work_placeholder($m['src'], $caption, 'work-figure__img');
     } elseif (work_asset_exists($m['src'])) {
-      $inner = '<a class="work-figure__zoom" href="' . work_e(work_url($m['src'])) . '" target="_blank" rel="noopener" title="Open full size">'
+      $inner = '<a class="work-figure__open" href="' . work_e(work_url($m['src'])) . '" data-lightbox="image" data-caption="' . work_e($caption) . '" aria-label="View larger: ' . work_e($caption) . '">'
              . work_picture($m['src'], $m['alt'], 'work-figure__img') . '</a>';
     } else {
       $inner = work_placeholder($m['src'], $m['alt'], 'work-figure__img');
@@ -130,4 +133,5 @@ echo work_warnings_html();
 
 </main>
 
+<script src="/assets/lightbox.js?v=1" defer></script>
 <?php include WORK_ROOT . '/footer.php'; ?>

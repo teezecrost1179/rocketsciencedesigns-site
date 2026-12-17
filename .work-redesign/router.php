@@ -9,4 +9,9 @@ if ($path !== '/' && !file_exists($file) && is_file($file . '.php')) {
     require $file . '.php';
     return true;
 }
+// .mp4 files aren't in git: play the live site's copy when there's no local one.
+if (preg_match('#^/portfolio/.+\.mp4$#i', $path) && !file_exists($file)) {
+    header('Location: https://rocketsciencedesigns.com' . $path, true, 302);
+    return true;
+}
 return false;

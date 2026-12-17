@@ -12,7 +12,7 @@ order:       1
 client:      Paw Prints Mobile Veterinary Ultrasound
 short:       Paw Prints
 what:        Mobile ultrasound and echocardiography for veterinary clinics across Manitoba.
-result:      A new website, one booking system in place of 11 forms, and a calm corner for dogs at BarkFest.
+result:      Paw Prints wanted the works. A new website, one booking system in place of 11 forms, and a calm corner for dogs at BarkFest.
 tags:        Website, Booking system, Automation, Social, Events & print
 year:        2026
 live:        https://pawprintsmobile.com
@@ -64,13 +64,13 @@ Short videos (reels) that show the people and patients behind the scans. Two are
 
 ### Trade show: BarkFest 2026
 
-BarkFest is a weekend dog festival at Red River Exhibition Park, and it's a lot for some dogs. So instead of a standard booth, Paw Prints built a Calm K9 Corner: half of their 10-by-10 space was curtained off as a quiet spot where overwhelmed dogs could settle on mats, with calming music and complimentary mini massage sessions. PEMF mats were part of the mix, Paw Prints also sponsored the Dog Spaw, and the corner took donations for rescue.
+BarkFest is a weekend dog festival at Red River Exhibition Park, and it's a lot for some dogs. So instead of a standard booth, Paw Prints built a Calm K9 Corner: half of their 10-by-15-foot space was curtained off as a quiet spot where overwhelmed dogs could settle on mats, with calming music and complimentary mini massage sessions. PEMF mats were part of the mix, Paw Prints also sponsored the Dog Spaw, and the corner took donations for rescue.
 
 @piece BarkFest Calm K9 Corner
 
-I ran the booth from planning to load-in, covering the layout, sourcing and coordination with the organizers, and I designed and produced the print:
+I organized the booth from planning to load-in. I worked out the 10-by-15-foot footprint from scale drawings of the booth assets, then negotiated the space with the event organizers. I also handled the sourcing, and I designed and produced the print:
 
-- an aisle sandwich board inviting people in
+- a floor-standing A-frame sign inviting people in from the aisle
 - wooden signs for the Holter monitoring program and the coming MSK ultrasound service, each with a QR code to the website
 - printed table runners and curtain signs
 - a print ad in BARKS + BONES magazine, plus web banners for the BarkFest site

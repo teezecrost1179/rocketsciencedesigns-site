@@ -72,8 +72,9 @@
     return node;
   }
 
-  function mediaNode(m) {
+  function mediaNode(m, title) {
     if (m.type === 'video') {
+      if (window.RSDLightbox) return window.RSDLightbox.playableVideo(m.src, m.poster, title);
       var video = el('video');
       video.controls = true;
       video.playsInline = true;
@@ -83,10 +84,19 @@
       return video;
     }
     if (m.type === 'image') {
+      var fig = el('figure');
+      var link = el('a', 'work-dialog__zoom');
+      link.href = m.src;
+      link.dataset.lightbox = 'image';
+      link.dataset.caption = m.caption || '';
+      link.setAttribute('aria-label', 'View larger: ' + (m.caption || m.alt));
       var img = el('img');
       img.src = m.src;
       img.alt = m.alt;
-      return img;
+      link.appendChild(img);
+      fig.appendChild(link);
+      if (m.caption) fig.appendChild(el('figcaption', '', m.caption));
+      return fig;
     }
     var box = el('div', 'work-dialog__missing', 'Image coming soon: ' + m.name);
     box.setAttribute('role', 'img');
@@ -123,7 +133,7 @@
 
     clearMedia();
     var holder = dialog.querySelector('.work-dialog__media');
-    item.media.forEach(function (m) { holder.appendChild(mediaNode(m)); });
+    item.media.forEach(function (m) { holder.appendChild(mediaNode(m, item.title)); });
 
     var caseWrap = dialog.querySelector('.work-dialog__case');
     var caseLink = caseWrap.querySelector('a');
@@ -184,6 +194,7 @@
   // On the document, not the dialog: after opening from a shared link, focus can sit on <body>.
   document.addEventListener('keydown', function (e) {
     if (!dialog.open || e.altKey || e.ctrlKey || e.metaKey) return;
+    if (window.RSDLightbox && window.RSDLightbox.isOpen()) return; // the viewer on top has its own arrows
     if (e.target.tagName === 'VIDEO') return; // arrows seek the video
     if (e.key === 'ArrowLeft') { e.preventDefault(); step(-1); }
     if (e.key === 'ArrowRight') { e.preventDefault(); step(1); }

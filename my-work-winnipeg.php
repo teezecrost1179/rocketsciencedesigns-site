@@ -4,7 +4,7 @@ require_once __DIR__ . '/includes/work-render.php';
 
 $pageTitle       = 'Work & Case Studies | Rocket Science Designs, Winnipeg';
 $metaDescription = 'Case studies and selected work from Rocket Science Designs: websites, Shopify builds, branding, email, video, print and events for Winnipeg and Manitoba businesses.';
-$extraHead       = '<link rel="stylesheet" href="/assets/work.css?v=3">';
+$extraHead       = '<link rel="stylesheet" href="/assets/work.css?v=4">';
 
 // Only offer filters that have at least one live piece.
 $usedTypes = [];
@@ -27,7 +27,7 @@ foreach ($workItems as $item) {
         'poster' => work_asset_exists($m['poster']) ? work_url($m['poster']) : '',
       ];
     } elseif (work_asset_exists($m['src'])) {
-      $media[] = ['type' => 'image', 'src' => work_url(work_webp($m['src']) ?: $m['src']), 'alt' => $m['alt']];
+      $media[] = ['type' => 'image', 'src' => work_url(work_webp($m['src']) ?: $m['src']), 'alt' => $m['alt'], 'caption' => $m['caption'] ?? ''];
     } else {
       $media[] = ['type' => 'missing', 'name' => basename($m['src']), 'alt' => $m['alt']];
     }
@@ -142,12 +142,13 @@ echo work_warnings_html();
         <p class="work-dialog__client"></p>
         <p class="work-tags work-dialog__tags"></p>
         <p class="work-dialog__desc"></p>
-        <div class="work-dialog__media"></div>
+        <div class="work-dialog__media" data-lightbox-group></div>
         <p class="work-dialog__case"><a data-from="dialog"></a></p>
     </div>
 </dialog>
 
 <script type="application/json" id="work-data"><?= json_encode($detail, JSON_HEX_TAG | JSON_HEX_AMP | JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_INVALID_UTF8_SUBSTITUTE) ?></script>
-<script src="/assets/work.js?v=2" defer></script>
+<script src="/assets/lightbox.js?v=1" defer></script>
+<script src="/assets/work.js?v=3" defer></script>
 
 <?php include __DIR__ . '/footer.php'; ?>

@@ -78,7 +78,8 @@
             inset: 0;
             background: linear-gradient(270deg,
                     rgba(0, 0, 0, 1) 0%,
-                    rgba(0, 0, 0, 0) 25%);
+                    rgba(0, 0, 0, .62) 14%,
+                    rgba(0, 0, 0, 0) 32%);
             z-index: 1;
         }
 
@@ -109,7 +110,7 @@
         .brand img {
             height: 56px;
             width: auto;
-            margin: 12px 0 12px 0;
+            margin: 15.6px 0 15.6px 0; /* 30% more than the original 12px */
         }
 
 
@@ -134,7 +135,7 @@
             padding: 0 18px;
             text-decoration: none;
             color: var(--text-light);
-            font-weight: 500;
+            font-weight: 500; /* Manrope 500 is loaded in header.php; before, this fell back to 400 */
             text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
             white-space: nowrap;
             transition: background-color 0.18s ease, color 0.18s ease, transform 0.18s ease;

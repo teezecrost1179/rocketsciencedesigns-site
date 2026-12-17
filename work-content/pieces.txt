@@ -183,14 +183,14 @@ Part of the GET BRIGHT email series, which covers natural ways to start the day 
 client:  Paw Prints Mobile Veterinary Ultrasound
 types:   print
 case:    paw-prints
-image:   portfolio-print-pawprints-signage.jpg | The aisle sandwich board and two service signs
-image:   portfolio-print-pawprints-signage-sandwich-board.jpg | Sandwich board: the Calm K9 Corner
+image:   portfolio-print-pawprints-signage.jpg | The floor-standing A-frame sign and two service signs
+image:   portfolio-print-pawprints-signage-sandwich-board.jpg | Floor-standing A-frame sign, [SIZE] : the Calm K9 Corner
 image:   portfolio-print-pawprints-signage-holter.jpg | Holter monitoring sign
 image:   portfolio-print-pawprints-signage-msk.jpg | Musculoskeletal ultrasound sign
-image:   portfolio-print-pawprints-signage-table-runner.jpg | Printed table runner
-alt:     Paw Prints sandwich board, wooden service signs and branded table runner
+image:   portfolio-print-pawprints-signage-table-runner.jpg | Table runner, [SIZE]
+alt:     Paw Prints A-frame sign, wooden service signs and branded table runner
 
-An aisle sandwich board to invite people in, wooden signs announcing Holter monitoring and the coming MSK ultrasound service, and printed table runners. Each sign carries a QR code that leads to the website.
+A floor-standing A-frame sign to invite people in from the aisle, wooden signs announcing Holter monitoring and the coming MSK ultrasound service, and printed table runners. Each sign carries a QR code that leads to the website.
 
 == Parenity Logo
 client:  Parenity
@@ -273,9 +273,9 @@ Giveaways that solve a real problem at a dog festival: a labelled bottle of wate
 client:  Paw Prints Mobile Veterinary Ultrasound
 types:   print
 case:    paw-prints
-image:   portfolio-print-pawprints-cards.jpg | Front and back of the business card
-image:   portfolio-print-pawprints-cards-front.jpg | Front: the logo over a soft, fur-textured background
-image:   portfolio-print-pawprints-cards-back.jpg | Back: contact details and a QR code to the website
+image:   portfolio-print-pawprints-cards.jpg | Paw Prints Business Cards
+image:   portfolio-print-pawprints-cards-front.jpg | Business Cards - Front
+image:   portfolio-print-pawprints-cards-back.jpg | Business Cards - Back
 alt:     Paw Prints business cards, front and back, with rounded corners
 
 Business cards printed with a soft velvet finish and cut with rounded corners. The back carries the contact details and a QR code to the website.

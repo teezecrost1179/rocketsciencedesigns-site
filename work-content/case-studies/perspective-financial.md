@@ -33,7 +33,7 @@ I rebuilt the site from scratch as a fast, custom-coded site: a refreshed look, 
 
 ### Domains
 
-I restructured everything around that licensing question. The main site is scoped to Manitoba, with a team page that introduces each advisor. Each of the three advisors also has a personal site for clients in other provinces, written around their own provinces, titles and contact details.
+I restructured everything around that licensing question. The main site is scoped to Manitoba, with a team page that introduces each advisor. Each of the three advisors also has a personal site for clients in other provinces, written around their own provinces, titles and contact details. I proposed the new domains, searched for and bought them, and hooked each one up, so the owners had one less thing to worry about.
 
 @piece Perspective Financial Advisor Sites
 

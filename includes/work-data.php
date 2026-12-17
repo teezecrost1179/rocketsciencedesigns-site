@@ -115,7 +115,7 @@ function work_parse_pieces(string $file, array &$warn): array {
     $media = [];
     foreach ($f['media'] as $m) {
       if ($m['type'] === 'image') {
-        $media[] = ['type' => 'image', 'src' => $m['src'], 'alt' => $m['extra'] !== '' ? $m['extra'] : $alt];
+        $media[] = ['type' => 'image', 'src' => $m['src'], 'alt' => $m['extra'] !== '' ? $m['extra'] : $alt, 'caption' => $m['extra']];
       } else {
         // video: optional "| poster.jpg"; defaults to the thumb
         $media[] = ['type' => 'video', 'src' => $m['src'], 'poster' => $m['extra'] !== '' ? work_path($m['extra']) : $thumb];
