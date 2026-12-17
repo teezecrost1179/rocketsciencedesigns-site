@@ -550,6 +550,7 @@ A site for a fictional local beauty brand, built to demo Rocket Receptionâ€™s ca
 == Perspective Financial Website
 client:  Perspective Financial
 types:   websites
+date:    2026-10
 case:    perspective-financial
 image:   portfolio-web-perspective.jpg
 alt:     Perspective Financial homepage
@@ -559,6 +560,7 @@ A custom-built site for a Winnipeg financial firm, redesigned so every advisorâ€
 == Perspective Financial Advisor Sites
 client:  Perspective Financial
 types:   websites
+date:    2026-10
 case:    perspective-financial
 image:   portfolio-web-perspective-advisors.jpg
 alt:     Three advisor websites, each listing the provinces that advisor is licensed in
