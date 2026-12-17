@@ -41,6 +41,7 @@
 == Paw Prints Website
 client:  Paw Prints Mobile Veterinary Ultrasound
 types:   websites
+date:    2026-03
 case:    paw-prints
 image:   portfolio-web-pawprints.jpg
 alt:     Paw Prints Mobile Veterinary Ultrasound homepage on desktop and phone
@@ -50,6 +51,7 @@ A fast, hand-built site written for the vets who refer to Paw Prints. The servic
 == Vet Booking & Intake System
 client:  Paw Prints Mobile Veterinary Ultrasound
 types:   websites
+date:    2026-04
 case:    paw-prints
 image:   portfolio-web-pawprints-booking.jpg
 alt:     Paw Prints online booking form for veterinary clinics
@@ -59,6 +61,7 @@ One booking flow replaced 11 separate intake forms. Clinics book the appointment
 == Staff Dashboard & Auto-Fill
 client:  Paw Prints Mobile Veterinary Ultrasound
 types:   automation
+date:    2026-11
 case:    paw-prints
 image:   portfolio-auto-pawprints-autofill.jpg | Staff dashboard, with client details obscured
 image:   portfolio-auto-pawprints-autofill-ready.jpg | The prompt staff see before auto-fill runs: review the page, then click Fill Fields
@@ -89,6 +92,7 @@ A fast three-month replatform: we moved FXR’s entire website and its data from
 == Adulting Done Bright Shopify Store
 client:  Adulting Done Bright by Parenity
 types:   websites
+date:    2024
 case:    adulting-done-bright
 image:   portfolio-web-adbhome.jpg
 alt:     Adulting Done Bright homepage with product jar and bright citrus colours
@@ -109,6 +113,7 @@ The opening video for the Adulting Done Bright landing page. It mixes customer-m
 == Adulting Done Bright Landing Page
 client:  Adulting Done Bright by Parenity
 types:   websites
+date:    2025
 case:    adulting-done-bright
 image:   portfolio-web-adblanding.jpg
 alt:     Adulting Done Bright landing page with customer video testimonials
@@ -118,6 +123,7 @@ A landing page built to sell one product to people who already love coffee, carr
 == Adulting Done Bright Logo
 client:  Adulting Done Bright by Parenity
 types:   branding
+date:    2024
 case:    adulting-done-bright
 image:   portfolio-graphics-adblogo.jpg
 alt:     Adulting Done Bright logo
@@ -146,6 +152,7 @@ A print ad for the BarkFest issue of BARKS + BONES magazine, plus matching web b
 == Rocket Reception Website
 client:  Rocket Reception
 types:   websites
+date:    2026-01
 image:   portfolio-web-rocketreception.jpg
 alt:     Rocket Reception homepage for an AI phone receptionist
 
@@ -163,6 +170,7 @@ A seasonal promotional email for FXR’s goggle line.
 == Rocket Science Designs Logo, 2016 to 2026
 client:  Rocket Science Designs
 types:   branding
+date:    2026-01
 image:   portfolio-graphics-rocketlogo.jpg | Original 2016 Rocket Science Designs logo
 image:   portfolio-graphics-rocketlogo26.jpg | Refreshed 2026 Rocket Science Designs logo
 thumb:   portfolio-graphics-rocketlogo26-thumb.jpg
@@ -182,6 +190,7 @@ A holiday promotion built and scheduled in Klaviyo. The snow at the top is an an
 == Adulting Done Bright “Sun” Email
 client:  Adulting Done Bright by Parenity
 types:   marketing
+date:    2025
 case:    adulting-done-bright
 image:   portfolio-email-adb-sun.jpg
 alt:     Adulting Done Bright email about morning sunlight
@@ -205,6 +214,7 @@ A floor-standing A-frame sign to invite people in from the aisle, wooden signs a
 == Parenity Logo
 client:  Parenity
 types:   branding
+date:    2024
 image:   portfolio-graphics-parenitylogo.jpg
 alt:     Parenity logo
 
@@ -213,6 +223,7 @@ The parent-company mark for Parenity, balancing wellness with modern simplicity.
 == In-Store “What It Is” Banner
 client:  Adulting Done Bright by Parenity
 types:   print
+date:    2025
 case:    adulting-done-bright
 image:   portfolio-graphics-whatitisbanner.jpg
 alt:     Retail banner explaining what Adulting Done Bright is
@@ -222,6 +233,7 @@ An in-store banner that explains the product to shoppers seeing it on the shelf 
 == Energy Ingredients Guide
 client:  Adulting Done Bright by Parenity
 types:   print, marketing
+date:    2025
 case:    adulting-done-bright
 image:   portfolio-graphics-energypdf.jpg
 alt:     Cover of a downloadable guide to natural energy ingredients
@@ -231,6 +243,7 @@ A quick-reference guide to functional energy ingredients, designed for both prin
 == Product Benefits Illustration
 client:  Adulting Done Bright by Parenity
 types:   print
+date:    2025
 case:    adulting-done-bright
 image:   portfolio-graphics-jarrefreshingly.jpg
 alt:     Illustrated Adulting Done Bright jar surrounded by product benefits
@@ -286,6 +299,7 @@ Giveaways that solve a real problem at a dog festival: a labelled bottle of wate
 == Business Cards
 client:  Paw Prints Mobile Veterinary Ultrasound
 types:   print
+date:    2026-03
 case:    paw-prints
 image:   portfolio-print-pawprints-cards.jpg | Paw Prints Business Cards
 image:   portfolio-print-pawprints-cards-front.jpg | Business Cards - Front
@@ -419,6 +433,7 @@ A calm, inspirational social post built on macro video.
 == Jar and Scoop Product Photo
 client:  Adulting Done Bright by Parenity
 types:   photography
+date:    2025
 case:    adulting-done-bright
 image:   portfolio-photo-jarscoop.jpg
 alt:     Adulting Done Bright jar with a scoop of drink mix
@@ -428,6 +443,7 @@ A clean product shot used across the store, ads and print.
 == Jar with Ice Product Photo
 client:  Adulting Done Bright by Parenity
 types:   photography
+date:    2025
 case:    adulting-done-bright
 image:   portfolio-photo-jarice.jpg
 alt:     Adulting Done Bright jar styled with ice
@@ -437,6 +453,7 @@ A styled shot built around refreshment.
 == AA Batteries Product Photo
 client:  Adulting Done Bright by Parenity
 types:   photography
+date:    2025
 case:    adulting-done-bright
 image:   portfolio-photo-aabatteries.jpg
 alt:     Pack of AA batteries photographed on a clean background
@@ -509,6 +526,7 @@ A sale announcement designed around one clear call to action.
 == Adulting Done Bright “Water” Email
 client:  Adulting Done Bright by Parenity
 types:   marketing
+date:    2025
 case:    adulting-done-bright
 image:   portfolio-email-adb-water.jpg
 alt:     Adulting Done Bright email about morning hydration
@@ -518,6 +536,7 @@ Another email in the GET BRIGHT series, this one on morning hydration.
 == WPG Beauty Demo Site
 client:  Rocket Reception
 types:   websites
+date:    2026-01
 image:   portfolio-web-wpgbeauty.jpg
 alt:     Homepage for a fictional Winnipeg beauty brand
 
@@ -549,6 +568,7 @@ A personal site for each of three advisors, with their own provinces, titles and
 == Hockey Team Logo
 client:  Winnipeg Whiteout
 types:   branding
+date:    2026-07
 image:   winnipeg-whiteout-10in.jpg | The final crest
 image:   winnipeg-whiteout-jerseys-options.jpg | Six directions presented before the crest was chosen
 image:   winnipeg-whiteout-jersey-mockup.jpg | Jersey mockup only, not the final jersey
@@ -560,6 +580,7 @@ A team crest for the Winnipeg Whiteout: a bold W over a compass star, ringed in 
 == Memorial Design
 client:  Private client
 types:   branding
+date:    2026-02
 image:   portfolio-graphics-memorial.jpg | Two memorial designs, side by side
 image:   headstone-hockey-wheat.jpg | Wheat and a hockey stick
 image:   headstone-rn-lillies.jpg | Lilies above a nursing emblem
